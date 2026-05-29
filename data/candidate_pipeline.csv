@@ -1,0 +1,555 @@
+candidate_id,job_id,role_title,source_channel,recruiter_id,seniority_level,applied_date,screened_date,interviewed_date,offered_date,joined_date,drop_stage,outcome,days_applied_to_screened,days_screened_to_interviewed,days_interviewed_to_offered,days_offered_to_joined
+CND-0001,JOB-001,Java Developer,Naukri Portal,REC-02,Mid,2024-02-03,,,,,Applied,Dropped,,,,
+CND-0002,JOB-001,Java Developer,Naukri Portal,REC-10,Mid,2024-01-30,2024-01-31,2024-02-14,2024-02-20,2024-03-05,,Joined,1.0,14.0,6.0,14.0
+CND-0003,JOB-001,Java Developer,Naukri Portal,REC-05,Mid,2024-02-04,2024-02-06,2024-02-17,2024-02-24,2024-04-24,,Joined,2.0,11.0,7.0,60.0
+CND-0004,JOB-001,Java Developer,Naukri Portal,REC-09,Mid,2024-02-05,,,,,Applied,Dropped,,,,
+CND-0005,JOB-001,Java Developer,Naukri Portal,REC-01,Mid,2024-02-01,,,,,Applied,Dropped,,,,
+CND-0006,JOB-001,Java Developer,Naukri Portal,REC-11,Mid,2024-01-29,,,,,Applied,Dropped,,,,
+CND-0007,JOB-001,Java Developer,Naukri Portal,REC-06,Mid,2024-01-30,,,,,Applied,Dropped,,,,
+CND-0008,JOB-001,Java Developer,LinkedIn,REC-04,Mid,2024-01-31,2024-02-05,2024-02-12,,,Interviewed,Dropped,5.0,7.0,,
+CND-0009,JOB-001,Java Developer,Naukri Portal,REC-07,Mid,2024-02-03,2024-02-07,,,,Screened,Dropped,4.0,,,
+CND-0010,JOB-001,Java Developer,LinkedIn,REC-11,Mid,2024-01-30,2024-01-31,2024-02-09,,,Interviewed,Dropped,1.0,9.0,,
+CND-0011,JOB-001,Java Developer,Naukri Portal,REC-03,Mid,2024-02-04,,,,,Applied,Dropped,,,,
+CND-0012,JOB-001,Java Developer,Naukri Portal,REC-15,Mid,2024-01-30,2024-02-03,,,,Screened,Dropped,4.0,,,
+CND-0013,JOB-001,Java Developer,LinkedIn,REC-09,Mid,2024-01-29,2024-01-30,,,,Screened,Dropped,1.0,,,
+CND-0014,JOB-001,Java Developer,Naukri Portal,REC-04,Mid,2024-02-04,,,,,Applied,Dropped,,,,
+CND-0015,JOB-001,Java Developer,Naukri Portal,REC-07,Mid,2024-02-02,,,,,Applied,Dropped,,,,
+CND-0016,JOB-001,Java Developer,LinkedIn,REC-12,Mid,2024-02-05,,,,,Applied,Dropped,,,,
+CND-0017,JOB-001,Java Developer,Naukri Portal,REC-01,Mid,2024-01-29,,,,,Applied,Dropped,,,,
+CND-0018,JOB-001,Java Developer,LinkedIn,REC-09,Mid,2024-01-31,2024-02-01,,,,Screened,Dropped,1.0,,,
+CND-0019,JOB-001,Java Developer,LinkedIn,REC-11,Mid,2024-02-01,,,,,Applied,Dropped,,,,
+CND-0020,JOB-001,Java Developer,Employee Referral,REC-04,Mid,2024-01-29,,,,,Applied,Dropped,,,,
+CND-0021,JOB-002,Python Developer,Employee Referral,REC-04,Mid,2024-03-16,,,,,Applied,Dropped,,,,
+CND-0022,JOB-002,Python Developer,Naukri Portal,REC-11,Mid,2024-03-15,,,,,Applied,Dropped,,,,
+CND-0023,JOB-002,Python Developer,LinkedIn,REC-02,Mid,2024-03-11,2024-03-15,,,,Screened,Dropped,4.0,,,
+CND-0024,JOB-002,Python Developer,Naukri Portal,REC-09,Mid,2024-03-15,2024-03-17,2024-03-31,,,Interviewed,Dropped,2.0,14.0,,
+CND-0025,JOB-002,Python Developer,Naukri Portal,REC-09,Mid,2024-03-15,2024-03-20,2024-04-03,2024-04-10,2024-04-24,,Joined,5.0,14.0,7.0,14.0
+CND-0026,JOB-002,Python Developer,Employee Referral,REC-03,Mid,2024-03-15,2024-03-16,,,,Screened,Dropped,1.0,,,
+CND-0027,JOB-002,Python Developer,Naukri Portal,REC-04,Mid,2024-03-16,2024-03-18,2024-04-01,2024-04-05,,Offered,Dropped,2.0,14.0,4.0,
+CND-0028,JOB-002,Python Developer,Naukri Portal,REC-05,Mid,2024-03-11,,,,,Applied,Dropped,,,,
+CND-0029,JOB-002,Python Developer,Naukri Portal,REC-05,Mid,2024-03-13,2024-03-17,,,,Screened,Dropped,4.0,,,
+CND-0030,JOB-002,Python Developer,Naukri Portal,REC-15,Mid,2024-03-13,,,,,Applied,Dropped,,,,
+CND-0031,JOB-002,Python Developer,Naukri Portal,REC-09,Mid,2024-03-13,,,,,Applied,Dropped,,,,
+CND-0032,JOB-002,Python Developer,Naukri Portal,REC-15,Mid,2024-03-11,,,,,Applied,Dropped,,,,
+CND-0033,JOB-002,Python Developer,Naukri Portal,REC-02,Mid,2024-03-16,2024-03-21,2024-03-30,2024-04-02,2024-04-16,,Joined,5.0,9.0,3.0,14.0
+CND-0034,JOB-002,Python Developer,LinkedIn,REC-03,Mid,2024-03-17,,,,,Applied,Dropped,,,,
+CND-0035,JOB-002,Python Developer,Employee Referral,REC-13,Mid,2024-03-17,,,,,Applied,Dropped,,,,
+CND-0036,JOB-002,Python Developer,LinkedIn,REC-02,Mid,2024-03-17,2024-03-18,2024-03-25,2024-03-30,2024-04-29,,Joined,1.0,7.0,5.0,30.0
+CND-0037,JOB-002,Python Developer,Naukri Portal,REC-11,Mid,2024-03-14,,,,,Applied,Dropped,,,,
+CND-0038,JOB-002,Python Developer,Employee Referral,REC-13,Mid,2024-03-15,2024-03-18,2024-03-27,2024-04-02,2024-04-09,,Joined,3.0,9.0,6.0,7.0
+CND-0039,JOB-002,Python Developer,Naukri Portal,REC-10,Mid,2024-03-15,,,,,Applied,Dropped,,,,
+CND-0040,JOB-002,Python Developer,Naukri Portal,REC-12,Mid,2024-03-16,2024-03-20,2024-03-29,,,Interviewed,Dropped,4.0,9.0,,
+CND-0041,JOB-003,DevOps Engineer,LinkedIn,REC-01,Senior,2024-02-08,2024-02-11,2024-02-29,2024-03-06,2024-04-05,,Joined,3.0,18.0,6.0,30.0
+CND-0042,JOB-003,DevOps Engineer,Naukri Portal,REC-05,Senior,2024-02-11,2024-02-14,,,,Screened,Dropped,3.0,,,
+CND-0043,JOB-003,DevOps Engineer,Naukri Portal,REC-07,Senior,2024-02-07,2024-02-12,2024-02-21,,,Interviewed,Dropped,5.0,9.0,,
+CND-0044,JOB-003,DevOps Engineer,Naukri Portal,REC-10,Senior,2024-02-10,2024-02-14,2024-02-25,,,Interviewed,Dropped,4.0,11.0,,
+CND-0045,JOB-003,DevOps Engineer,Naukri Portal,REC-09,Senior,2024-02-10,2024-02-11,2024-02-22,2024-02-25,,Offered,Dropped,1.0,11.0,3.0,
+CND-0046,JOB-003,DevOps Engineer,Job Fair,REC-10,Senior,2024-02-06,2024-02-10,,,,Screened,Dropped,4.0,,,
+CND-0047,JOB-003,DevOps Engineer,LinkedIn,REC-08,Senior,2024-02-11,,,,,Applied,Dropped,,,,
+CND-0048,JOB-003,DevOps Engineer,LinkedIn,REC-15,Senior,2024-02-06,,,,,Applied,Dropped,,,,
+CND-0049,JOB-003,DevOps Engineer,Employee Referral,REC-12,Senior,2024-02-12,2024-02-13,,,,Screened,Dropped,1.0,,,
+CND-0050,JOB-003,DevOps Engineer,Naukri Portal,REC-08,Senior,2024-02-10,2024-02-14,2024-02-25,2024-03-02,2024-03-16,,Joined,4.0,11.0,6.0,14.0
+CND-0051,JOB-003,DevOps Engineer,Naukri Portal,REC-13,Senior,2024-02-08,2024-02-11,2024-02-20,2024-02-24,2024-03-25,,Joined,3.0,9.0,4.0,30.0
+CND-0052,JOB-003,DevOps Engineer,Naukri Portal,REC-15,Senior,2024-02-06,,,,,Applied,Dropped,,,,
+CND-0053,JOB-003,DevOps Engineer,Naukri Portal,REC-03,Senior,2024-02-08,2024-02-09,2024-02-18,,,Interviewed,Dropped,1.0,9.0,,
+CND-0054,JOB-003,DevOps Engineer,Naukri Portal,REC-15,Senior,2024-02-05,,,,,Applied,Dropped,,,,
+CND-0055,JOB-003,DevOps Engineer,Naukri Portal,REC-06,Senior,2024-02-09,2024-02-13,2024-03-02,2024-03-09,2024-04-08,,Joined,4.0,18.0,7.0,30.0
+CND-0056,JOB-004,Data Engineer,Naukri Portal,REC-07,Senior,2024-05-26,,,,,Applied,Dropped,,,,
+CND-0057,JOB-004,Data Engineer,LinkedIn,REC-13,Senior,2024-05-25,2024-05-27,2024-06-14,,,Interviewed,Dropped,2.0,18.0,,
+CND-0058,JOB-004,Data Engineer,Naukri Portal,REC-10,Senior,2024-05-19,2024-05-20,2024-05-25,,,Interviewed,Dropped,1.0,5.0,,
+CND-0059,JOB-004,Data Engineer,Naukri Portal,REC-08,Senior,2024-05-24,2024-05-27,2024-06-05,,,Interviewed,Dropped,3.0,9.0,,
+CND-0060,JOB-004,Data Engineer,Naukri Portal,REC-01,Senior,2024-05-19,,,,,Applied,Dropped,,,,
+CND-0061,JOB-004,Data Engineer,Naukri Portal,REC-11,Senior,2024-05-19,2024-05-20,,,,Screened,Dropped,1.0,,,
+CND-0062,JOB-004,Data Engineer,Naukri Portal,REC-03,Senior,2024-05-26,2024-05-27,2024-06-03,,,Interviewed,Dropped,1.0,7.0,,
+CND-0063,JOB-004,Data Engineer,LinkedIn,REC-12,Senior,2024-05-20,2024-05-22,,,,Screened,Dropped,2.0,,,
+CND-0064,JOB-004,Data Engineer,Naukri Portal,REC-11,Senior,2024-05-25,2024-05-29,2024-06-05,,,Interviewed,Dropped,4.0,7.0,,
+CND-0065,JOB-004,Data Engineer,LinkedIn,REC-05,Senior,2024-05-20,2024-05-25,2024-06-03,,,Interviewed,Dropped,5.0,9.0,,
+CND-0066,JOB-004,Data Engineer,LinkedIn,REC-01,Senior,2024-05-25,,,,,Applied,Dropped,,,,
+CND-0067,JOB-004,Data Engineer,Direct Outreach,REC-11,Senior,2024-05-26,2024-05-28,2024-06-08,2024-06-12,2024-07-27,,Joined,2.0,11.0,4.0,45.0
+CND-0068,JOB-004,Data Engineer,Naukri Portal,REC-14,Senior,2024-05-23,2024-05-26,,,,Screened,Dropped,3.0,,,
+CND-0069,JOB-004,Data Engineer,Employee Referral,REC-04,Senior,2024-05-26,2024-05-31,,,,Screened,Dropped,5.0,,,
+CND-0070,JOB-004,Data Engineer,Employee Referral,REC-03,Senior,2024-05-26,,,,,Applied,Dropped,,,,
+CND-0071,JOB-004,Data Engineer,Naukri Portal,REC-05,Senior,2024-05-23,,,,,Applied,Dropped,,,,
+CND-0072,JOB-004,Data Engineer,Direct Outreach,REC-02,Senior,2024-05-22,2024-05-26,2024-06-06,2024-06-13,,Offered,Dropped,4.0,11.0,7.0,
+CND-0073,JOB-004,Data Engineer,Naukri Portal,REC-07,Senior,2024-05-22,2024-05-25,2024-06-03,2024-06-07,2024-07-07,,Joined,3.0,9.0,4.0,30.0
+CND-0074,JOB-004,Data Engineer,LinkedIn,REC-05,Senior,2024-05-23,,,,,Applied,Dropped,,,,
+CND-0075,JOB-004,Data Engineer,LinkedIn,REC-06,Senior,2024-05-20,2024-05-25,,,,Screened,Dropped,5.0,,,
+CND-0076,JOB-004,Data Engineer,LinkedIn,REC-05,Senior,2024-05-23,2024-05-24,2024-05-31,,,Interviewed,Dropped,1.0,7.0,,
+CND-0077,JOB-004,Data Engineer,Naukri Portal,REC-05,Senior,2024-05-19,2024-05-20,,,,Screened,Dropped,1.0,,,
+CND-0078,JOB-005,React Developer,Naukri Portal,REC-01,Mid,2024-04-22,2024-04-26,2024-05-05,2024-05-09,2024-05-30,,Joined,4.0,9.0,4.0,21.0
+CND-0079,JOB-005,React Developer,Naukri Portal,REC-02,Mid,2024-04-18,,,,,Applied,Dropped,,,,
+CND-0080,JOB-005,React Developer,Naukri Portal,REC-05,Mid,2024-04-19,,,,,Applied,Dropped,,,,
+CND-0081,JOB-005,React Developer,LinkedIn,REC-10,Mid,2024-04-21,,,,,Applied,Dropped,,,,
+CND-0082,JOB-005,React Developer,Employee Referral,REC-05,Mid,2024-04-24,2024-04-27,2024-05-02,2024-05-04,2024-05-18,,Joined,3.0,5.0,2.0,14.0
+CND-0083,JOB-005,React Developer,LinkedIn,REC-03,Mid,2024-04-21,2024-04-23,2024-04-30,2024-05-07,2024-05-21,,Joined,2.0,7.0,7.0,14.0
+CND-0084,JOB-005,React Developer,LinkedIn,REC-12,Mid,2024-04-25,2024-04-26,2024-05-14,2024-05-21,2024-06-20,,Joined,1.0,18.0,7.0,30.0
+CND-0085,JOB-005,React Developer,Naukri Portal,REC-04,Mid,2024-04-20,2024-04-23,,,,Screened,Dropped,3.0,,,
+CND-0086,JOB-005,React Developer,Naukri Portal,REC-12,Mid,2024-04-22,,,,,Applied,Dropped,,,,
+CND-0087,JOB-005,React Developer,LinkedIn,REC-12,Mid,2024-04-24,2024-04-27,,,,Screened,Dropped,3.0,,,
+CND-0088,JOB-005,React Developer,Naukri Portal,REC-07,Mid,2024-04-23,,,,,Applied,Dropped,,,,
+CND-0089,JOB-005,React Developer,Naukri Portal,REC-11,Mid,2024-04-18,2024-04-21,,,,Screened,Dropped,3.0,,,
+CND-0090,JOB-005,React Developer,Naukri Portal,REC-08,Mid,2024-04-22,2024-04-24,2024-05-03,2024-05-05,2024-05-26,,Joined,2.0,9.0,2.0,21.0
+CND-0091,JOB-005,React Developer,Naukri Portal,REC-03,Mid,2024-04-23,2024-04-27,2024-05-04,,,Interviewed,Dropped,4.0,7.0,,
+CND-0092,JOB-005,React Developer,Naukri Portal,REC-05,Mid,2024-04-23,2024-04-24,2024-05-03,2024-05-05,2024-05-26,,Joined,1.0,9.0,2.0,21.0
+CND-0093,JOB-005,React Developer,Naukri Portal,REC-06,Mid,2024-04-25,2024-04-29,2024-05-06,2024-05-10,,Offered,Dropped,4.0,7.0,4.0,
+CND-0094,JOB-005,React Developer,Direct Outreach,REC-10,Mid,2024-04-21,,,,,Applied,Dropped,,,,
+CND-0095,JOB-005,React Developer,Naukri Portal,REC-07,Mid,2024-04-19,2024-04-21,2024-05-09,2024-05-11,2024-05-25,,Joined,2.0,18.0,2.0,14.0
+CND-0096,JOB-005,React Developer,Naukri Portal,REC-12,Mid,2024-04-22,2024-04-26,,,,Screened,Dropped,4.0,,,
+CND-0097,JOB-005,React Developer,Naukri Portal,REC-07,Mid,2024-04-21,2024-04-26,2024-05-10,2024-05-14,2024-06-28,,Joined,5.0,14.0,4.0,45.0
+CND-0098,JOB-005,React Developer,LinkedIn,REC-05,Mid,2024-04-18,2024-04-21,2024-05-05,2024-05-12,2024-05-26,,Joined,3.0,14.0,7.0,14.0
+CND-0099,JOB-005,React Developer,Naukri Portal,REC-09,Mid,2024-04-24,2024-04-28,2024-05-12,2024-05-15,2024-05-29,,Joined,4.0,14.0,3.0,14.0
+CND-0100,JOB-006,QA Automation Engineer,Naukri Portal,REC-08,Mid,2024-01-30,2024-02-03,2024-02-17,2024-02-20,2024-02-27,,Joined,4.0,14.0,3.0,7.0
+CND-0101,JOB-006,QA Automation Engineer,LinkedIn,REC-14,Mid,2024-01-25,,,,,Applied,Dropped,,,,
+CND-0102,JOB-006,QA Automation Engineer,Employee Referral,REC-01,Mid,2024-01-26,2024-01-30,,,,Screened,Dropped,4.0,,,
+CND-0103,JOB-006,QA Automation Engineer,LinkedIn,REC-05,Mid,2024-01-29,2024-02-03,2024-02-14,2024-02-21,2024-03-13,,Joined,5.0,11.0,7.0,21.0
+CND-0104,JOB-006,QA Automation Engineer,LinkedIn,REC-13,Mid,2024-01-31,,,,,Applied,Dropped,,,,
+CND-0105,JOB-006,QA Automation Engineer,Naukri Portal,REC-11,Mid,2024-01-28,2024-01-30,,,,Screened,Dropped,2.0,,,
+CND-0106,JOB-006,QA Automation Engineer,LinkedIn,REC-14,Mid,2024-01-25,,,,,Applied,Dropped,,,,
+CND-0107,JOB-006,QA Automation Engineer,Naukri Portal,REC-01,Mid,2024-01-24,2024-01-27,2024-02-03,,,Interviewed,Dropped,3.0,7.0,,
+CND-0108,JOB-006,QA Automation Engineer,Naukri Portal,REC-11,Mid,2024-01-26,,,,,Applied,Dropped,,,,
+CND-0109,JOB-006,QA Automation Engineer,LinkedIn,REC-07,Mid,2024-01-27,2024-01-31,2024-02-05,2024-02-09,2024-03-10,,Joined,4.0,5.0,4.0,30.0
+CND-0110,JOB-006,QA Automation Engineer,Naukri Portal,REC-05,Mid,2024-01-26,2024-01-27,2024-02-05,2024-02-12,2024-03-13,,Joined,1.0,9.0,7.0,30.0
+CND-0111,JOB-006,QA Automation Engineer,Naukri Portal,REC-07,Mid,2024-01-31,,,,,Applied,Dropped,,,,
+CND-0112,JOB-006,QA Automation Engineer,Naukri Portal,REC-10,Mid,2024-01-28,,,,,Applied,Dropped,,,,
+CND-0113,JOB-006,QA Automation Engineer,Employee Referral,REC-07,Mid,2024-01-28,2024-01-29,2024-02-09,2024-02-11,2024-03-12,,Joined,1.0,11.0,2.0,30.0
+CND-0114,JOB-006,QA Automation Engineer,Employee Referral,REC-13,Mid,2024-01-27,2024-02-01,,,,Screened,Dropped,5.0,,,
+CND-0115,JOB-007,Cloud Architect,LinkedIn,REC-12,Lead,2024-05-11,2024-05-12,2024-05-23,,,Interviewed,Dropped,1.0,11.0,,
+CND-0116,JOB-007,Cloud Architect,Naukri Portal,REC-03,Lead,2024-05-10,,,,,Applied,Dropped,,,,
+CND-0117,JOB-007,Cloud Architect,Naukri Portal,REC-04,Lead,2024-05-11,2024-05-16,2024-05-25,2024-05-29,2024-06-12,,Joined,5.0,9.0,4.0,14.0
+CND-0118,JOB-007,Cloud Architect,Naukri Portal,REC-13,Lead,2024-05-13,2024-05-16,,,,Screened,Dropped,3.0,,,
+CND-0119,JOB-007,Cloud Architect,LinkedIn,REC-04,Lead,2024-05-15,,,,,Applied,Dropped,,,,
+CND-0120,JOB-007,Cloud Architect,LinkedIn,REC-01,Lead,2024-05-13,,,,,Applied,Dropped,,,,
+CND-0121,JOB-007,Cloud Architect,Naukri Portal,REC-12,Lead,2024-05-13,,,,,Applied,Dropped,,,,
+CND-0122,JOB-007,Cloud Architect,LinkedIn,REC-06,Lead,2024-05-10,2024-05-12,2024-05-23,2024-05-27,,Offered,Dropped,2.0,11.0,4.0,
+CND-0123,JOB-007,Cloud Architect,Employee Referral,REC-15,Lead,2024-05-13,,,,,Applied,Dropped,,,,
+CND-0124,JOB-007,Cloud Architect,Naukri Portal,REC-01,Lead,2024-05-13,,,,,Applied,Dropped,,,,
+CND-0125,JOB-007,Cloud Architect,Naukri Portal,REC-09,Lead,2024-05-11,2024-05-15,2024-05-26,2024-06-01,2024-07-01,,Joined,4.0,11.0,6.0,30.0
+CND-0126,JOB-007,Cloud Architect,Naukri Portal,REC-02,Lead,2024-05-16,2024-05-21,,,,Screened,Dropped,5.0,,,
+CND-0127,JOB-007,Cloud Architect,Naukri Portal,REC-08,Lead,2024-05-16,2024-05-18,2024-05-23,2024-05-29,,Offered,Dropped,2.0,5.0,6.0,
+CND-0128,JOB-007,Cloud Architect,Naukri Portal,REC-02,Lead,2024-05-16,2024-05-17,2024-05-28,,,Interviewed,Dropped,1.0,11.0,,
+CND-0129,JOB-007,Cloud Architect,Naukri Portal,REC-03,Lead,2024-05-12,2024-05-13,2024-05-22,2024-05-25,2024-06-08,,Joined,1.0,9.0,3.0,14.0
+CND-0130,JOB-007,Cloud Architect,Naukri Portal,REC-14,Lead,2024-05-11,2024-05-13,,,,Screened,Dropped,2.0,,,
+CND-0131,JOB-007,Cloud Architect,Employee Referral,REC-03,Lead,2024-05-09,2024-05-12,2024-05-19,,,Interviewed,Dropped,3.0,7.0,,
+CND-0132,JOB-007,Cloud Architect,Naukri Portal,REC-07,Lead,2024-05-10,2024-05-11,2024-05-22,2024-05-24,2024-06-07,,Joined,1.0,11.0,2.0,14.0
+CND-0133,JOB-007,Cloud Architect,LinkedIn,REC-15,Lead,2024-05-13,2024-05-17,2024-05-20,2024-05-25,2024-06-08,,Joined,4.0,3.0,5.0,14.0
+CND-0134,JOB-008,Business Analyst,Naukri Portal,REC-02,Mid,2024-05-28,,,,,Applied,Dropped,,,,
+CND-0135,JOB-008,Business Analyst,Naukri Portal,REC-10,Mid,2024-05-28,2024-06-01,2024-06-10,2024-06-16,,Offered,Dropped,4.0,9.0,6.0,
+CND-0136,JOB-008,Business Analyst,LinkedIn,REC-15,Mid,2024-05-26,2024-05-30,2024-06-06,2024-06-11,2024-07-11,,Joined,4.0,7.0,5.0,30.0
+CND-0137,JOB-008,Business Analyst,Naukri Portal,REC-05,Mid,2024-05-28,2024-05-30,,,,Screened,Dropped,2.0,,,
+CND-0138,JOB-008,Business Analyst,Naukri Portal,REC-07,Mid,2024-05-24,2024-05-27,2024-06-05,2024-06-11,2024-07-11,,Joined,3.0,9.0,6.0,30.0
+CND-0139,JOB-008,Business Analyst,Employee Referral,REC-13,Mid,2024-05-29,2024-05-30,2024-06-10,2024-06-16,2024-06-30,,Joined,1.0,11.0,6.0,14.0
+CND-0140,JOB-008,Business Analyst,Employee Referral,REC-06,Mid,2024-05-28,2024-05-29,2024-06-07,2024-06-13,2024-07-13,,Joined,1.0,9.0,6.0,30.0
+CND-0141,JOB-008,Business Analyst,LinkedIn,REC-01,Mid,2024-05-27,,,,,Applied,Dropped,,,,
+CND-0142,JOB-008,Business Analyst,LinkedIn,REC-05,Mid,2024-05-28,,,,,Applied,Dropped,,,,
+CND-0143,JOB-008,Business Analyst,Employee Referral,REC-10,Mid,2024-05-29,,,,,Applied,Dropped,,,,
+CND-0144,JOB-008,Business Analyst,LinkedIn,REC-01,Mid,2024-05-24,,,,,Applied,Dropped,,,,
+CND-0145,JOB-008,Business Analyst,Naukri Portal,REC-06,Mid,2024-05-25,,,,,Applied,Dropped,,,,
+CND-0146,JOB-008,Business Analyst,Naukri Portal,REC-10,Mid,2024-05-24,,,,,Applied,Dropped,,,,
+CND-0147,JOB-008,Business Analyst,LinkedIn,REC-01,Mid,2024-05-24,2024-05-27,2024-06-05,,,Interviewed,Dropped,3.0,9.0,,
+CND-0148,JOB-008,Business Analyst,LinkedIn,REC-02,Mid,2024-05-28,,,,,Applied,Dropped,,,,
+CND-0149,JOB-008,Business Analyst,LinkedIn,REC-10,Mid,2024-05-30,2024-06-04,2024-06-07,,,Interviewed,Dropped,5.0,3.0,,
+CND-0150,JOB-008,Business Analyst,Naukri Portal,REC-04,Mid,2024-05-25,,,,,Applied,Dropped,,,,
+CND-0151,JOB-008,Business Analyst,Naukri Portal,REC-08,Mid,2024-05-29,,,,,Applied,Dropped,,,,
+CND-0152,JOB-008,Business Analyst,Naukri Portal,REC-04,Mid,2024-05-28,,,,,Applied,Dropped,,,,
+CND-0153,JOB-008,Business Analyst,LinkedIn,REC-07,Mid,2024-05-23,2024-05-27,2024-06-10,2024-06-16,2024-07-07,,Joined,4.0,14.0,6.0,21.0
+CND-0154,JOB-008,Business Analyst,Naukri Portal,REC-06,Mid,2024-05-25,2024-05-30,2024-06-10,2024-06-15,2024-06-29,,Joined,5.0,11.0,5.0,14.0
+CND-0155,JOB-008,Business Analyst,Naukri Portal,REC-07,Mid,2024-05-27,,,,,Applied,Dropped,,,,
+CND-0156,JOB-009,Scrum Master,Naukri Portal,REC-11,Senior,2024-05-20,2024-05-25,2024-06-12,2024-06-19,,Offered,Dropped,5.0,18.0,7.0,
+CND-0157,JOB-009,Scrum Master,Naukri Portal,REC-05,Senior,2024-05-22,2024-05-24,2024-06-04,2024-06-07,2024-06-28,,Joined,2.0,11.0,3.0,21.0
+CND-0158,JOB-009,Scrum Master,Naukri Portal,REC-10,Senior,2024-05-26,2024-05-31,2024-06-21,2024-06-28,2024-07-19,,Joined,5.0,21.0,7.0,21.0
+CND-0159,JOB-009,Scrum Master,LinkedIn,REC-13,Senior,2024-05-23,,,,,Applied,Dropped,,,,
+CND-0160,JOB-009,Scrum Master,Naukri Portal,REC-05,Senior,2024-05-26,,,,,Applied,Dropped,,,,
+CND-0161,JOB-009,Scrum Master,Naukri Portal,REC-05,Senior,2024-05-20,2024-05-21,2024-05-30,2024-06-05,,Offered,Dropped,1.0,9.0,6.0,
+CND-0162,JOB-009,Scrum Master,Employee Referral,REC-10,Senior,2024-05-22,2024-05-25,2024-06-03,,,Interviewed,Dropped,3.0,9.0,,
+CND-0163,JOB-009,Scrum Master,Employee Referral,REC-06,Senior,2024-05-20,2024-05-25,2024-05-28,2024-06-02,2024-06-23,,Joined,5.0,3.0,5.0,21.0
+CND-0164,JOB-009,Scrum Master,Employee Referral,REC-07,Senior,2024-05-25,2024-05-28,2024-06-02,,,Interviewed,Dropped,3.0,5.0,,
+CND-0165,JOB-009,Scrum Master,Naukri Portal,REC-11,Senior,2024-05-25,,,,,Applied,Dropped,,,,
+CND-0166,JOB-009,Scrum Master,Employee Referral,REC-15,Senior,2024-05-21,,,,,Applied,Dropped,,,,
+CND-0167,JOB-009,Scrum Master,LinkedIn,REC-15,Senior,2024-05-24,2024-05-27,2024-06-07,2024-06-13,2024-06-20,,Joined,3.0,11.0,6.0,7.0
+CND-0168,JOB-009,Scrum Master,LinkedIn,REC-06,Senior,2024-05-21,,,,,Applied,Dropped,,,,
+CND-0169,JOB-009,Scrum Master,LinkedIn,REC-09,Senior,2024-05-24,,,,,Applied,Dropped,,,,
+CND-0170,JOB-009,Scrum Master,Naukri Portal,REC-04,Senior,2024-05-24,,,,,Applied,Dropped,,,,
+CND-0171,JOB-009,Scrum Master,Job Fair,REC-03,Senior,2024-05-20,2024-05-23,2024-05-28,2024-06-04,2024-06-11,,Joined,3.0,5.0,7.0,7.0
+CND-0172,JOB-009,Scrum Master,LinkedIn,REC-03,Senior,2024-05-25,,,,,Applied,Dropped,,,,
+CND-0173,JOB-010,Node.js Developer,LinkedIn,REC-01,Junior,2024-04-30,2024-05-03,2024-05-10,2024-05-14,2024-06-13,,Joined,3.0,7.0,4.0,30.0
+CND-0174,JOB-010,Node.js Developer,Naukri Portal,REC-13,Junior,2024-05-01,,,,,Applied,Dropped,,,,
+CND-0175,JOB-010,Node.js Developer,Direct Outreach,REC-08,Junior,2024-05-01,2024-05-04,2024-05-13,2024-05-16,,Offered,Dropped,3.0,9.0,3.0,
+CND-0176,JOB-010,Node.js Developer,Naukri Portal,REC-11,Junior,2024-05-01,2024-05-04,2024-05-09,,,Interviewed,Dropped,3.0,5.0,,
+CND-0177,JOB-010,Node.js Developer,LinkedIn,REC-05,Junior,2024-05-01,,,,,Applied,Dropped,,,,
+CND-0178,JOB-010,Node.js Developer,Naukri Portal,REC-15,Junior,2024-04-27,2024-05-01,2024-05-19,2024-05-24,2024-06-07,,Joined,4.0,18.0,5.0,14.0
+CND-0179,JOB-010,Node.js Developer,Naukri Portal,REC-01,Junior,2024-04-29,2024-04-30,2024-05-11,,,Interviewed,Dropped,1.0,11.0,,
+CND-0180,JOB-010,Node.js Developer,Employee Referral,REC-08,Junior,2024-04-26,2024-04-30,,,,Screened,Dropped,4.0,,,
+CND-0181,JOB-010,Node.js Developer,Naukri Portal,REC-14,Junior,2024-04-26,2024-05-01,2024-05-12,,,Interviewed,Dropped,5.0,11.0,,
+CND-0182,JOB-010,Node.js Developer,Naukri Portal,REC-04,Junior,2024-04-30,2024-05-05,2024-05-10,2024-05-16,2024-06-06,,Joined,5.0,5.0,6.0,21.0
+CND-0183,JOB-010,Node.js Developer,LinkedIn,REC-05,Junior,2024-04-30,2024-05-01,2024-05-08,2024-05-15,2024-06-05,,Joined,1.0,7.0,7.0,21.0
+CND-0184,JOB-010,Node.js Developer,Direct Outreach,REC-09,Junior,2024-04-24,2024-04-28,2024-05-01,,,Interviewed,Dropped,4.0,3.0,,
+CND-0185,JOB-010,Node.js Developer,Naukri Portal,REC-13,Junior,2024-04-25,,,,,Applied,Dropped,,,,
+CND-0186,JOB-010,Node.js Developer,LinkedIn,REC-02,Junior,2024-04-29,,,,,Applied,Dropped,,,,
+CND-0187,JOB-010,Node.js Developer,Naukri Portal,REC-14,Junior,2024-04-26,2024-04-30,,,,Screened,Dropped,4.0,,,
+CND-0188,JOB-010,Node.js Developer,Naukri Portal,REC-12,Junior,2024-05-01,,,,,Applied,Dropped,,,,
+CND-0189,JOB-010,Node.js Developer,Naukri Portal,REC-04,Junior,2024-04-24,2024-04-27,2024-05-06,2024-05-12,2024-05-19,,Joined,3.0,9.0,6.0,7.0
+CND-0190,JOB-011,Java Developer,Naukri Portal,REC-13,Mid,2024-01-02,,,,,Applied,Dropped,,,,
+CND-0191,JOB-011,Java Developer,LinkedIn,REC-07,Mid,2024-01-08,2024-01-12,2024-01-21,2024-01-26,2024-02-16,,Joined,4.0,9.0,5.0,21.0
+CND-0192,JOB-011,Java Developer,Naukri Portal,REC-02,Mid,2024-01-08,2024-01-09,,,,Screened,Dropped,1.0,,,
+CND-0193,JOB-011,Java Developer,Naukri Portal,REC-02,Mid,2024-01-03,2024-01-06,2024-01-13,,,Interviewed,Dropped,3.0,7.0,,
+CND-0194,JOB-011,Java Developer,Naukri Portal,REC-08,Mid,2024-01-02,2024-01-05,2024-01-14,,,Interviewed,Dropped,3.0,9.0,,
+CND-0195,JOB-011,Java Developer,LinkedIn,REC-06,Mid,2024-01-04,,,,,Applied,Dropped,,,,
+CND-0196,JOB-011,Java Developer,LinkedIn,REC-13,Mid,2024-01-09,,,,,Applied,Dropped,,,,
+CND-0197,JOB-011,Java Developer,Naukri Portal,REC-11,Mid,2024-01-07,,,,,Applied,Dropped,,,,
+CND-0198,JOB-011,Java Developer,Naukri Portal,REC-10,Mid,2024-01-04,2024-01-08,2024-01-17,,,Interviewed,Dropped,4.0,9.0,,
+CND-0199,JOB-011,Java Developer,Naukri Portal,REC-06,Mid,2024-01-06,2024-01-08,,,,Screened,Dropped,2.0,,,
+CND-0200,JOB-011,Java Developer,Naukri Portal,REC-15,Mid,2024-01-03,2024-01-06,,,,Screened,Dropped,3.0,,,
+CND-0201,JOB-011,Java Developer,LinkedIn,REC-12,Mid,2024-01-09,,,,,Applied,Dropped,,,,
+CND-0202,JOB-011,Java Developer,Employee Referral,REC-08,Mid,2024-01-04,2024-01-08,2024-01-22,2024-01-26,2024-02-25,,Joined,4.0,14.0,4.0,30.0
+CND-0203,JOB-011,Java Developer,Naukri Portal,REC-05,Mid,2024-01-04,2024-01-06,,,,Screened,Dropped,2.0,,,
+CND-0204,JOB-011,Java Developer,Naukri Portal,REC-03,Mid,2024-01-05,,,,,Applied,Dropped,,,,
+CND-0205,JOB-011,Java Developer,Naukri Portal,REC-06,Mid,2024-01-09,,,,,Applied,Dropped,,,,
+CND-0206,JOB-011,Java Developer,Employee Referral,REC-02,Mid,2024-01-06,2024-01-10,2024-01-21,2024-01-26,2024-02-02,,Joined,4.0,11.0,5.0,7.0
+CND-0207,JOB-011,Java Developer,LinkedIn,REC-08,Mid,2024-01-09,,,,,Applied,Dropped,,,,
+CND-0208,JOB-011,Java Developer,Employee Referral,REC-13,Mid,2024-01-04,2024-01-06,,,,Screened,Dropped,2.0,,,
+CND-0209,JOB-012,Python Developer,Naukri Portal,REC-05,Mid,2024-02-12,,,,,Applied,Dropped,,,,
+CND-0210,JOB-012,Python Developer,LinkedIn,REC-06,Mid,2024-02-14,,,,,Applied,Dropped,,,,
+CND-0211,JOB-012,Python Developer,LinkedIn,REC-09,Mid,2024-02-14,2024-02-16,,,,Screened,Dropped,2.0,,,
+CND-0212,JOB-012,Python Developer,LinkedIn,REC-10,Mid,2024-02-12,2024-02-14,2024-02-25,,,Interviewed,Dropped,2.0,11.0,,
+CND-0213,JOB-012,Python Developer,Employee Referral,REC-02,Mid,2024-02-10,,,,,Applied,Dropped,,,,
+CND-0214,JOB-012,Python Developer,Naukri Portal,REC-10,Mid,2024-02-16,2024-02-21,2024-03-01,2024-03-05,2024-03-19,,Joined,5.0,9.0,4.0,14.0
+CND-0215,JOB-012,Python Developer,Employee Referral,REC-07,Mid,2024-02-14,,,,,Applied,Dropped,,,,
+CND-0216,JOB-012,Python Developer,Naukri Portal,REC-08,Mid,2024-02-16,2024-02-20,,,,Screened,Dropped,4.0,,,
+CND-0217,JOB-012,Python Developer,Employee Referral,REC-06,Mid,2024-02-15,,,,,Applied,Dropped,,,,
+CND-0218,JOB-012,Python Developer,Naukri Portal,REC-09,Mid,2024-02-11,,,,,Applied,Dropped,,,,
+CND-0219,JOB-012,Python Developer,Naukri Portal,REC-08,Mid,2024-02-13,,,,,Applied,Dropped,,,,
+CND-0220,JOB-012,Python Developer,Naukri Portal,REC-07,Mid,2024-02-16,2024-02-18,2024-03-07,2024-03-13,2024-03-27,,Joined,2.0,18.0,6.0,14.0
+CND-0221,JOB-012,Python Developer,Job Fair,REC-08,Mid,2024-02-17,2024-02-20,2024-02-25,2024-03-01,2024-03-15,,Joined,3.0,5.0,5.0,14.0
+CND-0222,JOB-012,Python Developer,Naukri Portal,REC-08,Mid,2024-02-17,2024-02-20,2024-03-05,2024-03-09,2024-04-08,,Joined,3.0,14.0,4.0,30.0
+CND-0223,JOB-012,Python Developer,Naukri Portal,REC-10,Mid,2024-02-13,2024-02-16,2024-02-21,,,Interviewed,Dropped,3.0,5.0,,
+CND-0224,JOB-012,Python Developer,Job Fair,REC-11,Mid,2024-02-11,2024-02-13,2024-02-22,2024-02-26,,Offered,Dropped,2.0,9.0,4.0,
+CND-0225,JOB-013,DevOps Engineer,Naukri Portal,REC-01,Senior,2024-03-28,2024-03-30,2024-04-13,2024-04-16,2024-05-07,,Joined,2.0,14.0,3.0,21.0
+CND-0226,JOB-013,DevOps Engineer,LinkedIn,REC-03,Senior,2024-04-03,2024-04-08,2024-04-15,2024-04-21,2024-05-21,,Joined,5.0,7.0,6.0,30.0
+CND-0227,JOB-013,DevOps Engineer,Employee Referral,REC-06,Senior,2024-04-02,2024-04-03,2024-04-14,2024-04-21,2024-05-12,,Joined,1.0,11.0,7.0,21.0
+CND-0228,JOB-013,DevOps Engineer,Naukri Portal,REC-11,Senior,2024-03-31,2024-04-01,2024-04-08,2024-04-14,2024-05-05,,Joined,1.0,7.0,6.0,21.0
+CND-0229,JOB-013,DevOps Engineer,Naukri Portal,REC-10,Senior,2024-03-29,,,,,Applied,Dropped,,,,
+CND-0230,JOB-013,DevOps Engineer,Naukri Portal,REC-03,Senior,2024-04-03,2024-04-05,2024-04-16,2024-04-23,2024-05-23,,Joined,2.0,11.0,7.0,30.0
+CND-0231,JOB-013,DevOps Engineer,Naukri Portal,REC-11,Senior,2024-04-04,,,,,Applied,Dropped,,,,
+CND-0232,JOB-013,DevOps Engineer,Direct Outreach,REC-08,Senior,2024-04-02,,,,,Applied,Dropped,,,,
+CND-0233,JOB-013,DevOps Engineer,LinkedIn,REC-12,Senior,2024-04-01,2024-04-06,2024-04-24,,,Interviewed,Dropped,5.0,18.0,,
+CND-0234,JOB-013,DevOps Engineer,Direct Outreach,REC-05,Senior,2024-04-01,2024-04-03,2024-04-12,2024-04-18,2024-05-18,,Joined,2.0,9.0,6.0,30.0
+CND-0235,JOB-013,DevOps Engineer,Naukri Portal,REC-11,Senior,2024-04-03,2024-04-07,2024-04-25,,,Interviewed,Dropped,4.0,18.0,,
+CND-0236,JOB-013,DevOps Engineer,Direct Outreach,REC-02,Senior,2024-04-02,2024-04-06,,,,Screened,Dropped,4.0,,,
+CND-0237,JOB-013,DevOps Engineer,Employee Referral,REC-05,Senior,2024-04-01,,,,,Applied,Dropped,,,,
+CND-0238,JOB-013,DevOps Engineer,LinkedIn,REC-04,Senior,2024-03-31,2024-04-01,2024-04-10,,,Interviewed,Dropped,1.0,9.0,,
+CND-0239,JOB-013,DevOps Engineer,Naukri Portal,REC-08,Senior,2024-03-29,,,,,Applied,Dropped,,,,
+CND-0240,JOB-013,DevOps Engineer,Naukri Portal,REC-15,Senior,2024-03-30,2024-04-03,2024-04-17,,,Interviewed,Dropped,4.0,14.0,,
+CND-0241,JOB-013,DevOps Engineer,Direct Outreach,REC-06,Senior,2024-04-01,2024-04-02,2024-04-07,2024-04-13,,Offered,Dropped,1.0,5.0,6.0,
+CND-0242,JOB-013,DevOps Engineer,Employee Referral,REC-07,Senior,2024-03-30,2024-03-31,2024-04-09,2024-04-16,2024-05-31,,Joined,1.0,9.0,7.0,45.0
+CND-0243,JOB-013,DevOps Engineer,Naukri Portal,REC-10,Senior,2024-03-29,,,,,Applied,Dropped,,,,
+CND-0244,JOB-013,DevOps Engineer,Job Fair,REC-09,Senior,2024-04-04,2024-04-06,,,,Screened,Dropped,2.0,,,
+CND-0245,JOB-013,DevOps Engineer,Naukri Portal,REC-03,Senior,2024-04-04,2024-04-07,2024-04-10,2024-04-14,2024-05-14,,Joined,3.0,3.0,4.0,30.0
+CND-0246,JOB-014,Data Engineer,Employee Referral,REC-09,Senior,2024-03-01,2024-03-02,2024-03-07,2024-03-12,2024-03-26,,Joined,1.0,5.0,5.0,14.0
+CND-0247,JOB-014,Data Engineer,Naukri Portal,REC-13,Senior,2024-02-29,,,,,Applied,Dropped,,,,
+CND-0248,JOB-014,Data Engineer,LinkedIn,REC-01,Senior,2024-02-29,2024-03-03,,,,Screened,Dropped,3.0,,,
+CND-0249,JOB-014,Data Engineer,Naukri Portal,REC-07,Senior,2024-02-29,2024-03-01,2024-03-19,,,Interviewed,Dropped,1.0,18.0,,
+CND-0250,JOB-014,Data Engineer,Naukri Portal,REC-03,Senior,2024-03-03,,,,,Applied,Dropped,,,,
+CND-0251,JOB-014,Data Engineer,LinkedIn,REC-15,Senior,2024-03-03,2024-03-08,2024-03-22,2024-03-29,,Offered,Dropped,5.0,14.0,7.0,
+CND-0252,JOB-014,Data Engineer,Naukri Portal,REC-12,Senior,2024-03-01,2024-03-02,2024-03-07,,,Interviewed,Dropped,1.0,5.0,,
+CND-0253,JOB-014,Data Engineer,Naukri Portal,REC-03,Senior,2024-03-01,2024-03-06,2024-03-17,,,Interviewed,Dropped,5.0,11.0,,
+CND-0254,JOB-014,Data Engineer,Naukri Portal,REC-13,Senior,2024-02-25,,,,,Applied,Dropped,,,,
+CND-0255,JOB-014,Data Engineer,Naukri Portal,REC-10,Senior,2024-02-25,2024-03-01,2024-03-15,,,Interviewed,Dropped,5.0,14.0,,
+CND-0256,JOB-014,Data Engineer,Naukri Portal,REC-04,Senior,2024-02-26,2024-02-27,2024-03-09,2024-03-11,2024-03-18,,Joined,1.0,11.0,2.0,7.0
+CND-0257,JOB-014,Data Engineer,Naukri Portal,REC-07,Senior,2024-02-27,2024-02-29,2024-03-21,2024-03-26,2024-05-10,,Joined,2.0,21.0,5.0,45.0
+CND-0258,JOB-014,Data Engineer,Employee Referral,REC-07,Senior,2024-03-02,2024-03-03,2024-03-14,2024-03-21,2024-04-04,,Joined,1.0,11.0,7.0,14.0
+CND-0259,JOB-014,Data Engineer,Naukri Portal,REC-03,Senior,2024-02-28,2024-02-29,2024-03-21,2024-03-28,2024-04-18,,Joined,1.0,21.0,7.0,21.0
+CND-0260,JOB-014,Data Engineer,Naukri Portal,REC-06,Senior,2024-02-27,,,,,Applied,Dropped,,,,
+CND-0261,JOB-014,Data Engineer,Employee Referral,REC-13,Senior,2024-02-26,2024-02-27,2024-03-07,,,Interviewed,Dropped,1.0,9.0,,
+CND-0262,JOB-014,Data Engineer,Naukri Portal,REC-10,Senior,2024-02-25,2024-02-29,,,,Screened,Dropped,4.0,,,
+CND-0263,JOB-014,Data Engineer,LinkedIn,REC-07,Senior,2024-03-03,2024-03-05,2024-03-16,2024-03-19,2024-04-02,,Joined,2.0,11.0,3.0,14.0
+CND-0264,JOB-014,Data Engineer,LinkedIn,REC-06,Senior,2024-03-01,,,,,Applied,Dropped,,,,
+CND-0265,JOB-014,Data Engineer,Naukri Portal,REC-11,Senior,2024-02-28,,,,,Applied,Dropped,,,,
+CND-0266,JOB-014,Data Engineer,Naukri Portal,REC-10,Senior,2024-02-27,2024-03-02,2024-03-05,2024-03-12,2024-04-11,,Joined,4.0,3.0,7.0,30.0
+CND-0267,JOB-015,React Developer,Naukri Portal,REC-05,Mid,2024-04-02,2024-04-04,2024-04-13,2024-04-17,2024-05-01,,Joined,2.0,9.0,4.0,14.0
+CND-0268,JOB-015,React Developer,Naukri Portal,REC-07,Mid,2024-04-02,2024-04-07,2024-04-16,2024-04-20,2024-06-04,,Joined,5.0,9.0,4.0,45.0
+CND-0269,JOB-015,React Developer,Naukri Portal,REC-12,Mid,2024-03-30,,,,,Applied,Dropped,,,,
+CND-0270,JOB-015,React Developer,LinkedIn,REC-10,Mid,2024-03-27,,,,,Applied,Dropped,,,,
+CND-0271,JOB-015,React Developer,LinkedIn,REC-12,Mid,2024-03-30,,,,,Applied,Dropped,,,,
+CND-0272,JOB-015,React Developer,Employee Referral,REC-05,Mid,2024-03-27,2024-03-29,,,,Screened,Dropped,2.0,,,
+CND-0273,JOB-015,React Developer,Job Fair,REC-08,Mid,2024-03-30,2024-04-04,,,,Screened,Dropped,5.0,,,
+CND-0274,JOB-015,React Developer,Naukri Portal,REC-05,Mid,2024-04-02,2024-04-06,2024-04-15,2024-04-21,2024-05-12,,Joined,4.0,9.0,6.0,21.0
+CND-0275,JOB-015,React Developer,LinkedIn,REC-13,Mid,2024-04-01,,,,,Applied,Dropped,,,,
+CND-0276,JOB-015,React Developer,Naukri Portal,REC-10,Mid,2024-03-30,,,,,Applied,Dropped,,,,
+CND-0277,JOB-015,React Developer,Naukri Portal,REC-10,Mid,2024-04-02,,,,,Applied,Dropped,,,,
+CND-0278,JOB-015,React Developer,Naukri Portal,REC-07,Mid,2024-03-30,2024-04-03,2024-04-21,2024-04-26,2024-05-17,,Joined,4.0,18.0,5.0,21.0
+CND-0279,JOB-015,React Developer,Naukri Portal,REC-13,Mid,2024-04-01,,,,,Applied,Dropped,,,,
+CND-0280,JOB-015,React Developer,Naukri Portal,REC-03,Mid,2024-03-27,,,,,Applied,Dropped,,,,
+CND-0281,JOB-015,React Developer,Employee Referral,REC-14,Mid,2024-03-27,2024-03-28,,,,Screened,Dropped,1.0,,,
+CND-0282,JOB-015,React Developer,LinkedIn,REC-01,Mid,2024-03-30,2024-04-04,2024-04-09,2024-04-15,,Offered,Dropped,5.0,5.0,6.0,
+CND-0283,JOB-015,React Developer,Naukri Portal,REC-07,Mid,2024-03-27,2024-03-28,2024-04-04,2024-04-06,2024-05-06,,Joined,1.0,7.0,2.0,30.0
+CND-0284,JOB-015,React Developer,Employee Referral,REC-03,Mid,2024-03-28,2024-03-29,2024-04-05,2024-04-09,2024-04-23,,Joined,1.0,7.0,4.0,14.0
+CND-0285,JOB-015,React Developer,Naukri Portal,REC-07,Mid,2024-04-03,,,,,Applied,Dropped,,,,
+CND-0286,JOB-015,React Developer,LinkedIn,REC-05,Mid,2024-03-28,,,,,Applied,Dropped,,,,
+CND-0287,JOB-015,React Developer,Naukri Portal,REC-09,Mid,2024-04-03,2024-04-04,,,,Screened,Dropped,1.0,,,
+CND-0288,JOB-016,QA Automation Engineer,LinkedIn,REC-06,Mid,2024-04-08,2024-04-13,2024-04-20,2024-04-27,,Offered,Dropped,5.0,7.0,7.0,
+CND-0289,JOB-016,QA Automation Engineer,Naukri Portal,REC-15,Mid,2024-04-11,2024-04-16,2024-04-19,,,Interviewed,Dropped,5.0,3.0,,
+CND-0290,JOB-016,QA Automation Engineer,Naukri Portal,REC-03,Mid,2024-04-13,,,,,Applied,Dropped,,,,
+CND-0291,JOB-016,QA Automation Engineer,Naukri Portal,REC-10,Mid,2024-04-13,,,,,Applied,Dropped,,,,
+CND-0292,JOB-016,QA Automation Engineer,LinkedIn,REC-03,Mid,2024-04-08,2024-04-13,,,,Screened,Dropped,5.0,,,
+CND-0293,JOB-016,QA Automation Engineer,Naukri Portal,REC-02,Mid,2024-04-12,2024-04-17,2024-05-05,,,Interviewed,Dropped,5.0,18.0,,
+CND-0294,JOB-016,QA Automation Engineer,Naukri Portal,REC-08,Mid,2024-04-14,,,,,Applied,Dropped,,,,
+CND-0295,JOB-016,QA Automation Engineer,Direct Outreach,REC-07,Mid,2024-04-09,2024-04-14,2024-04-19,2024-04-22,2024-04-29,,Joined,5.0,5.0,3.0,7.0
+CND-0296,JOB-016,QA Automation Engineer,LinkedIn,REC-11,Mid,2024-04-09,,,,,Applied,Dropped,,,,
+CND-0297,JOB-016,QA Automation Engineer,Naukri Portal,REC-01,Mid,2024-04-11,,,,,Applied,Dropped,,,,
+CND-0298,JOB-016,QA Automation Engineer,Naukri Portal,REC-03,Mid,2024-04-08,2024-04-10,2024-04-19,,,Interviewed,Dropped,2.0,9.0,,
+CND-0299,JOB-016,QA Automation Engineer,Naukri Portal,REC-02,Mid,2024-04-12,,,,,Applied,Dropped,,,,
+CND-0300,JOB-016,QA Automation Engineer,Naukri Portal,REC-13,Mid,2024-04-08,2024-04-13,2024-05-04,2024-05-07,2024-05-21,,Joined,5.0,21.0,3.0,14.0
+CND-0301,JOB-016,QA Automation Engineer,Naukri Portal,REC-03,Mid,2024-04-08,2024-04-10,2024-04-19,2024-04-21,2024-06-05,,Joined,2.0,9.0,2.0,45.0
+CND-0302,JOB-016,QA Automation Engineer,Naukri Portal,REC-10,Mid,2024-04-10,,,,,Applied,Dropped,,,,
+CND-0303,JOB-016,QA Automation Engineer,Naukri Portal,REC-07,Mid,2024-04-12,,,,,Applied,Dropped,,,,
+CND-0304,JOB-016,QA Automation Engineer,Employee Referral,REC-08,Mid,2024-04-12,2024-04-16,2024-04-30,2024-05-03,2024-05-24,,Joined,4.0,14.0,3.0,21.0
+CND-0305,JOB-016,QA Automation Engineer,Naukri Portal,REC-03,Mid,2024-04-13,,,,,Applied,Dropped,,,,
+CND-0306,JOB-016,QA Automation Engineer,LinkedIn,REC-08,Mid,2024-04-10,,,,,Applied,Dropped,,,,
+CND-0307,JOB-016,QA Automation Engineer,Employee Referral,REC-07,Mid,2024-04-12,2024-04-13,2024-04-20,2024-04-23,2024-05-14,,Joined,1.0,7.0,3.0,21.0
+CND-0308,JOB-016,QA Automation Engineer,Naukri Portal,REC-12,Mid,2024-04-10,2024-04-14,,,,Screened,Dropped,4.0,,,
+CND-0309,JOB-017,Cloud Architect,LinkedIn,REC-03,Lead,2024-04-02,,,,,Applied,Dropped,,,,
+CND-0310,JOB-017,Cloud Architect,Naukri Portal,REC-07,Lead,2024-04-04,2024-04-05,2024-04-16,2024-04-22,2024-06-06,,Joined,1.0,11.0,6.0,45.0
+CND-0311,JOB-017,Cloud Architect,Naukri Portal,REC-13,Lead,2024-04-03,2024-04-08,,,,Screened,Dropped,5.0,,,
+CND-0312,JOB-017,Cloud Architect,Naukri Portal,REC-11,Lead,2024-04-03,2024-04-05,2024-04-08,2024-04-15,2024-06-14,,Joined,2.0,3.0,7.0,60.0
+CND-0313,JOB-017,Cloud Architect,LinkedIn,REC-02,Lead,2024-03-29,,,,,Applied,Dropped,,,,
+CND-0314,JOB-017,Cloud Architect,Naukri Portal,REC-09,Lead,2024-04-01,,,,,Applied,Dropped,,,,
+CND-0315,JOB-017,Cloud Architect,Naukri Portal,REC-11,Lead,2024-03-31,2024-04-03,2024-04-12,,,Interviewed,Dropped,3.0,9.0,,
+CND-0316,JOB-017,Cloud Architect,Direct Outreach,REC-03,Lead,2024-04-03,,,,,Applied,Dropped,,,,
+CND-0317,JOB-017,Cloud Architect,LinkedIn,REC-09,Lead,2024-04-05,2024-04-08,2024-04-17,,,Interviewed,Dropped,3.0,9.0,,
+CND-0318,JOB-017,Cloud Architect,Naukri Portal,REC-12,Lead,2024-03-30,2024-03-31,2024-04-11,2024-04-14,2024-05-14,,Joined,1.0,11.0,3.0,30.0
+CND-0319,JOB-017,Cloud Architect,Naukri Portal,REC-06,Lead,2024-04-04,,,,,Applied,Dropped,,,,
+CND-0320,JOB-017,Cloud Architect,Naukri Portal,REC-03,Lead,2024-03-31,,,,,Applied,Dropped,,,,
+CND-0321,JOB-017,Cloud Architect,LinkedIn,REC-15,Lead,2024-04-01,2024-04-05,2024-04-14,,,Interviewed,Dropped,4.0,9.0,,
+CND-0322,JOB-017,Cloud Architect,LinkedIn,REC-13,Lead,2024-03-30,,,,,Applied,Dropped,,,,
+CND-0323,JOB-017,Cloud Architect,Employee Referral,REC-03,Lead,2024-04-03,,,,,Applied,Dropped,,,,
+CND-0324,JOB-017,Cloud Architect,Naukri Portal,REC-11,Lead,2024-04-05,2024-04-10,2024-04-17,2024-04-22,2024-05-06,,Joined,5.0,7.0,5.0,14.0
+CND-0325,JOB-017,Cloud Architect,LinkedIn,REC-14,Lead,2024-04-02,2024-04-07,2024-04-18,2024-04-21,2024-05-05,,Joined,5.0,11.0,3.0,14.0
+CND-0326,JOB-017,Cloud Architect,Naukri Portal,REC-07,Lead,2024-03-31,,,,,Applied,Dropped,,,,
+CND-0327,JOB-017,Cloud Architect,Naukri Portal,REC-11,Lead,2024-03-31,,,,,Applied,Dropped,,,,
+CND-0328,JOB-017,Cloud Architect,Naukri Portal,REC-03,Lead,2024-04-03,2024-04-07,2024-04-21,,,Interviewed,Dropped,4.0,14.0,,
+CND-0329,JOB-017,Cloud Architect,Employee Referral,REC-09,Lead,2024-04-05,2024-04-09,2024-04-18,,,Interviewed,Dropped,4.0,9.0,,
+CND-0330,JOB-018,Business Analyst,LinkedIn,REC-04,Mid,2024-01-16,,,,,Applied,Dropped,,,,
+CND-0331,JOB-018,Business Analyst,Naukri Portal,REC-03,Mid,2024-01-19,2024-01-24,2024-02-04,2024-02-06,2024-02-20,,Joined,5.0,11.0,2.0,14.0
+CND-0332,JOB-018,Business Analyst,Job Fair,REC-09,Mid,2024-01-12,2024-01-16,,,,Screened,Dropped,4.0,,,
+CND-0333,JOB-018,Business Analyst,Employee Referral,REC-13,Mid,2024-01-15,2024-01-18,2024-01-21,2024-01-23,2024-03-23,,Joined,3.0,3.0,2.0,60.0
+CND-0334,JOB-018,Business Analyst,Naukri Portal,REC-13,Mid,2024-01-17,2024-01-22,,,,Screened,Dropped,5.0,,,
+CND-0335,JOB-018,Business Analyst,Naukri Portal,REC-04,Mid,2024-01-12,,,,,Applied,Dropped,,,,
+CND-0336,JOB-018,Business Analyst,Naukri Portal,REC-09,Mid,2024-01-14,2024-01-17,2024-01-24,2024-01-30,,Offered,Dropped,3.0,7.0,6.0,
+CND-0337,JOB-018,Business Analyst,Direct Outreach,REC-13,Mid,2024-01-18,2024-01-19,,,,Screened,Dropped,1.0,,,
+CND-0338,JOB-018,Business Analyst,Employee Referral,REC-04,Mid,2024-01-14,2024-01-17,2024-01-28,,,Interviewed,Dropped,3.0,11.0,,
+CND-0339,JOB-018,Business Analyst,LinkedIn,REC-11,Mid,2024-01-18,2024-01-22,2024-02-02,2024-02-04,2024-03-05,,Joined,4.0,11.0,2.0,30.0
+CND-0340,JOB-018,Business Analyst,Employee Referral,REC-08,Mid,2024-01-19,2024-01-22,2024-02-05,2024-02-07,2024-02-28,,Joined,3.0,14.0,2.0,21.0
+CND-0341,JOB-018,Business Analyst,Naukri Portal,REC-02,Mid,2024-01-18,2024-01-20,2024-02-03,2024-02-07,2024-02-21,,Joined,2.0,14.0,4.0,14.0
+CND-0342,JOB-018,Business Analyst,Naukri Portal,REC-08,Mid,2024-01-17,,,,,Applied,Dropped,,,,
+CND-0343,JOB-018,Business Analyst,LinkedIn,REC-14,Mid,2024-01-19,,,,,Applied,Dropped,,,,
+CND-0344,JOB-018,Business Analyst,Employee Referral,REC-08,Mid,2024-01-19,2024-01-20,2024-01-29,2024-02-01,2024-02-15,,Joined,1.0,9.0,3.0,14.0
+CND-0345,JOB-019,Scrum Master,Naukri Portal,REC-06,Senior,2024-05-21,,,,,Applied,Dropped,,,,
+CND-0346,JOB-019,Scrum Master,Employee Referral,REC-03,Senior,2024-05-17,2024-05-21,2024-06-01,2024-06-06,,Offered,Dropped,4.0,11.0,5.0,
+CND-0347,JOB-019,Scrum Master,Naukri Portal,REC-03,Senior,2024-05-20,2024-05-25,2024-05-28,2024-05-30,,Offered,Dropped,5.0,3.0,2.0,
+CND-0348,JOB-019,Scrum Master,Naukri Portal,REC-07,Senior,2024-05-18,,,,,Applied,Dropped,,,,
+CND-0349,JOB-019,Scrum Master,Naukri Portal,REC-05,Senior,2024-05-19,2024-05-23,,,,Screened,Dropped,4.0,,,
+CND-0350,JOB-019,Scrum Master,Job Fair,REC-03,Senior,2024-05-18,2024-05-23,,,,Screened,Dropped,5.0,,,
+CND-0351,JOB-019,Scrum Master,Naukri Portal,REC-04,Senior,2024-05-19,2024-05-23,,,,Screened,Dropped,4.0,,,
+CND-0352,JOB-019,Scrum Master,Employee Referral,REC-03,Senior,2024-05-18,2024-05-23,2024-06-01,,,Interviewed,Dropped,5.0,9.0,,
+CND-0353,JOB-019,Scrum Master,LinkedIn,REC-04,Senior,2024-05-21,2024-05-22,2024-06-02,2024-06-08,2024-06-22,,Joined,1.0,11.0,6.0,14.0
+CND-0354,JOB-019,Scrum Master,LinkedIn,REC-13,Senior,2024-05-20,,,,,Applied,Dropped,,,,
+CND-0355,JOB-019,Scrum Master,Naukri Portal,REC-11,Senior,2024-05-18,2024-05-23,2024-05-26,,,Interviewed,Dropped,5.0,3.0,,
+CND-0356,JOB-019,Scrum Master,Employee Referral,REC-10,Senior,2024-05-23,2024-05-26,2024-06-02,,,Interviewed,Dropped,3.0,7.0,,
+CND-0357,JOB-019,Scrum Master,Naukri Portal,REC-05,Senior,2024-05-20,2024-05-21,2024-06-08,2024-06-12,2024-07-03,,Joined,1.0,18.0,4.0,21.0
+CND-0358,JOB-019,Scrum Master,LinkedIn,REC-02,Senior,2024-05-19,,,,,Applied,Dropped,,,,
+CND-0359,JOB-019,Scrum Master,Naukri Portal,REC-15,Senior,2024-05-20,2024-05-22,2024-05-31,2024-06-07,2024-06-14,,Joined,2.0,9.0,7.0,7.0
+CND-0360,JOB-019,Scrum Master,LinkedIn,REC-14,Senior,2024-05-20,,,,,Applied,Dropped,,,,
+CND-0361,JOB-019,Scrum Master,Employee Referral,REC-02,Senior,2024-05-24,2024-05-29,2024-06-05,,,Interviewed,Dropped,5.0,7.0,,
+CND-0362,JOB-019,Scrum Master,Naukri Portal,REC-03,Senior,2024-05-17,2024-05-19,2024-05-28,,,Interviewed,Dropped,2.0,9.0,,
+CND-0363,JOB-019,Scrum Master,Naukri Portal,REC-12,Senior,2024-05-21,2024-05-22,2024-05-25,2024-05-29,2024-06-12,,Joined,1.0,3.0,4.0,14.0
+CND-0364,JOB-020,Node.js Developer,Naukri Portal,REC-09,Junior,2024-04-11,2024-04-12,2024-04-21,2024-04-25,2024-06-09,,Joined,1.0,9.0,4.0,45.0
+CND-0365,JOB-020,Node.js Developer,Naukri Portal,REC-12,Junior,2024-04-06,2024-04-07,,,,Screened,Dropped,1.0,,,
+CND-0366,JOB-020,Node.js Developer,Naukri Portal,REC-15,Junior,2024-04-08,2024-04-10,2024-04-24,2024-05-01,2024-05-22,,Joined,2.0,14.0,7.0,21.0
+CND-0367,JOB-020,Node.js Developer,Naukri Portal,REC-12,Junior,2024-04-11,2024-04-14,,,,Screened,Dropped,3.0,,,
+CND-0368,JOB-020,Node.js Developer,LinkedIn,REC-01,Junior,2024-04-08,2024-04-10,2024-05-01,2024-05-03,2024-06-17,,Joined,2.0,21.0,2.0,45.0
+CND-0369,JOB-020,Node.js Developer,Naukri Portal,REC-02,Junior,2024-04-13,,,,,Applied,Dropped,,,,
+CND-0370,JOB-020,Node.js Developer,Naukri Portal,REC-13,Junior,2024-04-10,,,,,Applied,Dropped,,,,
+CND-0371,JOB-020,Node.js Developer,Naukri Portal,REC-08,Junior,2024-04-09,2024-04-14,,,,Screened,Dropped,5.0,,,
+CND-0372,JOB-020,Node.js Developer,Naukri Portal,REC-04,Junior,2024-04-11,2024-04-12,2024-04-15,2024-04-22,2024-05-06,,Joined,1.0,3.0,7.0,14.0
+CND-0373,JOB-020,Node.js Developer,Naukri Portal,REC-08,Junior,2024-04-06,2024-04-08,2024-04-13,2024-04-19,2024-06-03,,Joined,2.0,5.0,6.0,45.0
+CND-0374,JOB-020,Node.js Developer,LinkedIn,REC-10,Junior,2024-04-07,,,,,Applied,Dropped,,,,
+CND-0375,JOB-020,Node.js Developer,Employee Referral,REC-02,Junior,2024-04-06,2024-04-10,2024-04-15,2024-04-19,2024-05-10,,Joined,4.0,5.0,4.0,21.0
+CND-0376,JOB-020,Node.js Developer,Naukri Portal,REC-08,Junior,2024-04-10,,,,,Applied,Dropped,,,,
+CND-0377,JOB-020,Node.js Developer,Naukri Portal,REC-13,Junior,2024-04-07,,,,,Applied,Dropped,,,,
+CND-0378,JOB-020,Node.js Developer,Naukri Portal,REC-06,Junior,2024-04-12,2024-04-13,,,,Screened,Dropped,1.0,,,
+CND-0379,JOB-020,Node.js Developer,Naukri Portal,REC-05,Junior,2024-04-07,,,,,Applied,Dropped,,,,
+CND-0380,JOB-021,Java Developer,Employee Referral,REC-12,Mid,2024-03-16,2024-03-18,,,,Screened,Dropped,2.0,,,
+CND-0381,JOB-021,Java Developer,Naukri Portal,REC-06,Mid,2024-03-22,,,,,Applied,Dropped,,,,
+CND-0382,JOB-021,Java Developer,Naukri Portal,REC-14,Mid,2024-03-18,2024-03-19,2024-04-02,,,Interviewed,Dropped,1.0,14.0,,
+CND-0383,JOB-021,Java Developer,Naukri Portal,REC-13,Mid,2024-03-18,,,,,Applied,Dropped,,,,
+CND-0384,JOB-021,Java Developer,Employee Referral,REC-04,Mid,2024-03-18,2024-03-20,2024-03-29,,,Interviewed,Dropped,2.0,9.0,,
+CND-0385,JOB-021,Java Developer,LinkedIn,REC-15,Mid,2024-03-17,2024-03-18,2024-03-25,,,Interviewed,Dropped,1.0,7.0,,
+CND-0386,JOB-021,Java Developer,Employee Referral,REC-13,Mid,2024-03-21,,,,,Applied,Dropped,,,,
+CND-0387,JOB-021,Java Developer,Naukri Portal,REC-03,Mid,2024-03-22,2024-03-26,2024-04-04,,,Interviewed,Dropped,4.0,9.0,,
+CND-0388,JOB-021,Java Developer,Naukri Portal,REC-05,Mid,2024-03-23,,,,,Applied,Dropped,,,,
+CND-0389,JOB-021,Java Developer,LinkedIn,REC-04,Mid,2024-03-20,2024-03-24,,,,Screened,Dropped,4.0,,,
+CND-0390,JOB-021,Java Developer,Naukri Portal,REC-03,Mid,2024-03-22,2024-03-24,,,,Screened,Dropped,2.0,,,
+CND-0391,JOB-021,Java Developer,Job Fair,REC-09,Mid,2024-03-16,2024-03-20,2024-03-29,2024-04-03,2024-04-24,,Joined,4.0,9.0,5.0,21.0
+CND-0392,JOB-021,Java Developer,Naukri Portal,REC-01,Mid,2024-03-21,,,,,Applied,Dropped,,,,
+CND-0393,JOB-021,Java Developer,Employee Referral,REC-13,Mid,2024-03-20,2024-03-21,2024-03-30,2024-04-05,,Offered,Dropped,1.0,9.0,6.0,
+CND-0394,JOB-021,Java Developer,LinkedIn,REC-05,Mid,2024-03-16,2024-03-18,2024-04-08,,,Interviewed,Dropped,2.0,21.0,,
+CND-0395,JOB-021,Java Developer,LinkedIn,REC-13,Mid,2024-03-21,,,,,Applied,Dropped,,,,
+CND-0396,JOB-021,Java Developer,LinkedIn,REC-10,Mid,2024-03-18,2024-03-23,2024-04-06,2024-04-11,,Offered,Dropped,5.0,14.0,5.0,
+CND-0397,JOB-021,Java Developer,Naukri Portal,REC-10,Mid,2024-03-19,2024-03-20,2024-03-23,2024-03-26,2024-04-09,,Joined,1.0,3.0,3.0,14.0
+CND-0398,JOB-021,Java Developer,Employee Referral,REC-14,Mid,2024-03-21,,,,,Applied,Dropped,,,,
+CND-0399,JOB-022,Python Developer,LinkedIn,REC-14,Mid,2024-04-07,,,,,Applied,Dropped,,,,
+CND-0400,JOB-022,Python Developer,Direct Outreach,REC-07,Mid,2024-04-03,,,,,Applied,Dropped,,,,
+CND-0401,JOB-022,Python Developer,Naukri Portal,REC-03,Mid,2024-04-08,2024-04-12,2024-04-19,2024-04-26,2024-05-17,,Joined,4.0,7.0,7.0,21.0
+CND-0402,JOB-022,Python Developer,LinkedIn,REC-14,Mid,2024-04-04,,,,,Applied,Dropped,,,,
+CND-0403,JOB-022,Python Developer,LinkedIn,REC-03,Mid,2024-04-04,2024-04-05,2024-04-23,,,Interviewed,Dropped,1.0,18.0,,
+CND-0404,JOB-022,Python Developer,LinkedIn,REC-15,Mid,2024-04-05,,,,,Applied,Dropped,,,,
+CND-0405,JOB-022,Python Developer,Naukri Portal,REC-06,Mid,2024-04-03,,,,,Applied,Dropped,,,,
+CND-0406,JOB-022,Python Developer,Naukri Portal,REC-11,Mid,2024-04-03,2024-04-06,,,,Screened,Dropped,3.0,,,
+CND-0407,JOB-022,Python Developer,Naukri Portal,REC-05,Mid,2024-04-03,,,,,Applied,Dropped,,,,
+CND-0408,JOB-022,Python Developer,Naukri Portal,REC-07,Mid,2024-04-04,2024-04-08,2024-04-17,2024-04-19,2024-05-19,,Joined,4.0,9.0,2.0,30.0
+CND-0409,JOB-022,Python Developer,LinkedIn,REC-04,Mid,2024-04-04,,,,,Applied,Dropped,,,,
+CND-0410,JOB-022,Python Developer,Employee Referral,REC-05,Mid,2024-04-02,,,,,Applied,Dropped,,,,
+CND-0411,JOB-022,Python Developer,Naukri Portal,REC-06,Mid,2024-04-04,,,,,Applied,Dropped,,,,
+CND-0412,JOB-022,Python Developer,Naukri Portal,REC-15,Mid,2024-04-03,2024-04-06,2024-04-17,2024-04-19,2024-05-19,,Joined,3.0,11.0,2.0,30.0
+CND-0413,JOB-022,Python Developer,Naukri Portal,REC-01,Mid,2024-04-03,,,,,Applied,Dropped,,,,
+CND-0414,JOB-022,Python Developer,Naukri Portal,REC-12,Mid,2024-04-06,,,,,Applied,Dropped,,,,
+CND-0415,JOB-022,Python Developer,Naukri Portal,REC-07,Mid,2024-04-09,,,,,Applied,Dropped,,,,
+CND-0416,JOB-023,DevOps Engineer,Naukri Portal,REC-05,Senior,2024-01-25,,,,,Applied,Dropped,,,,
+CND-0417,JOB-023,DevOps Engineer,Naukri Portal,REC-11,Senior,2024-01-22,2024-01-23,2024-01-28,2024-02-02,,Offered,Dropped,1.0,5.0,5.0,
+CND-0418,JOB-023,DevOps Engineer,Naukri Portal,REC-03,Senior,2024-01-23,,,,,Applied,Dropped,,,,
+CND-0419,JOB-023,DevOps Engineer,Naukri Portal,REC-05,Senior,2024-01-25,,,,,Applied,Dropped,,,,
+CND-0420,JOB-023,DevOps Engineer,Employee Referral,REC-10,Senior,2024-01-18,2024-01-20,,,,Screened,Dropped,2.0,,,
+CND-0421,JOB-023,DevOps Engineer,Naukri Portal,REC-09,Senior,2024-01-24,,,,,Applied,Dropped,,,,
+CND-0422,JOB-023,DevOps Engineer,Naukri Portal,REC-07,Senior,2024-01-24,2024-01-29,2024-02-16,2024-02-19,2024-02-26,,Joined,5.0,18.0,3.0,7.0
+CND-0423,JOB-023,DevOps Engineer,LinkedIn,REC-09,Senior,2024-01-20,2024-01-21,2024-01-30,2024-02-02,,Offered,Dropped,1.0,9.0,3.0,
+CND-0424,JOB-023,DevOps Engineer,Naukri Portal,REC-11,Senior,2024-01-24,2024-01-26,2024-02-06,2024-02-10,2024-03-11,,Joined,2.0,11.0,4.0,30.0
+CND-0425,JOB-023,DevOps Engineer,Naukri Portal,REC-09,Senior,2024-01-24,,,,,Applied,Dropped,,,,
+CND-0426,JOB-023,DevOps Engineer,Naukri Portal,REC-08,Senior,2024-01-18,2024-01-23,,,,Screened,Dropped,5.0,,,
+CND-0427,JOB-023,DevOps Engineer,Naukri Portal,REC-10,Senior,2024-01-19,2024-01-20,2024-01-25,2024-01-31,2024-03-16,,Joined,1.0,5.0,6.0,45.0
+CND-0428,JOB-023,DevOps Engineer,LinkedIn,REC-10,Senior,2024-01-25,,,,,Applied,Dropped,,,,
+CND-0429,JOB-023,DevOps Engineer,Naukri Portal,REC-10,Senior,2024-01-24,,,,,Applied,Dropped,,,,
+CND-0430,JOB-023,DevOps Engineer,Employee Referral,REC-12,Senior,2024-01-21,2024-01-22,2024-02-09,2024-02-11,2024-03-12,,Joined,1.0,18.0,2.0,30.0
+CND-0431,JOB-024,Data Engineer,Employee Referral,REC-11,Senior,2024-02-29,,,,,Applied,Dropped,,,,
+CND-0432,JOB-024,Data Engineer,Direct Outreach,REC-08,Senior,2024-03-04,2024-03-07,,,,Screened,Dropped,3.0,,,
+CND-0433,JOB-024,Data Engineer,Naukri Portal,REC-15,Senior,2024-03-05,2024-03-09,2024-03-23,2024-03-29,2024-04-05,,Joined,4.0,14.0,6.0,7.0
+CND-0434,JOB-024,Data Engineer,Naukri Portal,REC-13,Senior,2024-02-28,,,,,Applied,Dropped,,,,
+CND-0435,JOB-024,Data Engineer,Employee Referral,REC-14,Senior,2024-02-28,,,,,Applied,Dropped,,,,
+CND-0436,JOB-024,Data Engineer,Naukri Portal,REC-06,Senior,2024-03-02,,,,,Applied,Dropped,,,,
+CND-0437,JOB-024,Data Engineer,Naukri Portal,REC-07,Senior,2024-02-29,,,,,Applied,Dropped,,,,
+CND-0438,JOB-024,Data Engineer,Naukri Portal,REC-08,Senior,2024-03-01,2024-03-05,,,,Screened,Dropped,4.0,,,
+CND-0439,JOB-024,Data Engineer,Employee Referral,REC-12,Senior,2024-02-29,,,,,Applied,Dropped,,,,
+CND-0440,JOB-024,Data Engineer,Naukri Portal,REC-14,Senior,2024-03-02,2024-03-04,2024-03-15,2024-03-20,2024-05-04,,Joined,2.0,11.0,5.0,45.0
+CND-0441,JOB-024,Data Engineer,LinkedIn,REC-08,Senior,2024-03-01,2024-03-03,2024-03-06,2024-03-10,2024-04-09,,Joined,2.0,3.0,4.0,30.0
+CND-0442,JOB-024,Data Engineer,Employee Referral,REC-14,Senior,2024-03-04,,,,,Applied,Dropped,,,,
+CND-0443,JOB-024,Data Engineer,Naukri Portal,REC-11,Senior,2024-03-05,,,,,Applied,Dropped,,,,
+CND-0444,JOB-024,Data Engineer,Naukri Portal,REC-11,Senior,2024-03-04,2024-03-09,2024-03-20,2024-03-22,2024-04-05,,Joined,5.0,11.0,2.0,14.0
+CND-0445,JOB-024,Data Engineer,Naukri Portal,REC-05,Senior,2024-03-03,,,,,Applied,Dropped,,,,
+CND-0446,JOB-024,Data Engineer,Naukri Portal,REC-04,Senior,2024-02-28,2024-03-04,,,,Screened,Dropped,5.0,,,
+CND-0447,JOB-024,Data Engineer,Naukri Portal,REC-08,Senior,2024-03-03,2024-03-06,2024-03-15,2024-03-21,2024-04-11,,Joined,3.0,9.0,6.0,21.0
+CND-0448,JOB-024,Data Engineer,LinkedIn,REC-04,Senior,2024-03-06,2024-03-09,2024-03-23,,,Interviewed,Dropped,3.0,14.0,,
+CND-0449,JOB-024,Data Engineer,Naukri Portal,REC-03,Senior,2024-03-03,2024-03-08,2024-03-15,2024-03-19,2024-04-02,,Joined,5.0,7.0,4.0,14.0
+CND-0450,JOB-024,Data Engineer,Employee Referral,REC-07,Senior,2024-03-04,,,,,Applied,Dropped,,,,
+CND-0451,JOB-024,Data Engineer,Naukri Portal,REC-14,Senior,2024-02-29,,,,,Applied,Dropped,,,,
+CND-0452,JOB-024,Data Engineer,LinkedIn,REC-10,Senior,2024-02-29,2024-03-04,2024-03-13,2024-03-18,2024-04-08,,Joined,4.0,9.0,5.0,21.0
+CND-0453,JOB-025,React Developer,Naukri Portal,REC-04,Mid,2024-01-26,2024-01-30,2024-02-13,2024-02-16,2024-03-17,,Joined,4.0,14.0,3.0,30.0
+CND-0454,JOB-025,React Developer,Naukri Portal,REC-11,Mid,2024-01-23,2024-01-26,2024-01-29,2024-02-01,2024-02-15,,Joined,3.0,3.0,3.0,14.0
+CND-0455,JOB-025,React Developer,LinkedIn,REC-03,Mid,2024-01-27,2024-01-31,2024-02-18,2024-02-20,2024-03-21,,Joined,4.0,18.0,2.0,30.0
+CND-0456,JOB-025,React Developer,Employee Referral,REC-13,Mid,2024-01-24,2024-01-25,,,,Screened,Dropped,1.0,,,
+CND-0457,JOB-025,React Developer,LinkedIn,REC-06,Mid,2024-01-25,,,,,Applied,Dropped,,,,
+CND-0458,JOB-025,React Developer,Naukri Portal,REC-05,Mid,2024-01-23,2024-01-24,2024-01-31,2024-02-07,2024-02-28,,Joined,1.0,7.0,7.0,21.0
+CND-0459,JOB-025,React Developer,LinkedIn,REC-03,Mid,2024-01-26,,,,,Applied,Dropped,,,,
+CND-0460,JOB-025,React Developer,Naukri Portal,REC-15,Mid,2024-01-27,,,,,Applied,Dropped,,,,
+CND-0461,JOB-025,React Developer,LinkedIn,REC-03,Mid,2024-01-24,2024-01-25,2024-02-01,2024-02-08,2024-02-29,,Joined,1.0,7.0,7.0,21.0
+CND-0462,JOB-025,React Developer,LinkedIn,REC-10,Mid,2024-01-21,2024-01-26,2024-02-06,,,Interviewed,Dropped,5.0,11.0,,
+CND-0463,JOB-025,React Developer,Naukri Portal,REC-08,Mid,2024-01-27,2024-01-28,,,,Screened,Dropped,1.0,,,
+CND-0464,JOB-025,React Developer,LinkedIn,REC-11,Mid,2024-01-21,2024-01-24,2024-01-29,2024-02-04,2024-02-18,,Joined,3.0,5.0,6.0,14.0
+CND-0465,JOB-025,React Developer,Naukri Portal,REC-12,Mid,2024-01-22,,,,,Applied,Dropped,,,,
+CND-0466,JOB-025,React Developer,Naukri Portal,REC-04,Mid,2024-01-24,2024-01-27,2024-02-17,,,Interviewed,Dropped,3.0,21.0,,
+CND-0467,JOB-025,React Developer,Naukri Portal,REC-08,Mid,2024-01-24,,,,,Applied,Dropped,,,,
+CND-0468,JOB-025,React Developer,Naukri Portal,REC-11,Mid,2024-01-22,2024-01-23,,,,Screened,Dropped,1.0,,,
+CND-0469,JOB-025,React Developer,Naukri Portal,REC-09,Mid,2024-01-22,2024-01-23,2024-02-03,,,Interviewed,Dropped,1.0,11.0,,
+CND-0470,JOB-026,QA Automation Engineer,Naukri Portal,REC-03,Mid,2024-01-26,,,,,Applied,Dropped,,,,
+CND-0471,JOB-026,QA Automation Engineer,LinkedIn,REC-07,Mid,2024-01-27,2024-01-28,,,,Screened,Dropped,1.0,,,
+CND-0472,JOB-026,QA Automation Engineer,Naukri Portal,REC-11,Mid,2024-01-28,,,,,Applied,Dropped,,,,
+CND-0473,JOB-026,QA Automation Engineer,Naukri Portal,REC-10,Mid,2024-01-30,,,,,Applied,Dropped,,,,
+CND-0474,JOB-026,QA Automation Engineer,Naukri Portal,REC-02,Mid,2024-02-01,2024-02-05,2024-02-12,2024-02-17,2024-03-09,,Joined,4.0,7.0,5.0,21.0
+CND-0475,JOB-026,QA Automation Engineer,Naukri Portal,REC-12,Mid,2024-01-26,,,,,Applied,Dropped,,,,
+CND-0476,JOB-026,QA Automation Engineer,Employee Referral,REC-08,Mid,2024-02-02,2024-02-04,2024-02-15,2024-02-22,2024-03-23,,Joined,2.0,11.0,7.0,30.0
+CND-0477,JOB-026,QA Automation Engineer,Naukri Portal,REC-08,Mid,2024-01-27,2024-01-31,2024-02-05,2024-02-07,2024-03-08,,Joined,4.0,5.0,2.0,30.0
+CND-0478,JOB-026,QA Automation Engineer,Naukri Portal,REC-10,Mid,2024-01-29,2024-02-01,2024-02-12,2024-02-17,2024-03-02,,Joined,3.0,11.0,5.0,14.0
+CND-0479,JOB-026,QA Automation Engineer,LinkedIn,REC-07,Mid,2024-01-28,2024-02-02,,,,Screened,Dropped,5.0,,,
+CND-0480,JOB-026,QA Automation Engineer,Employee Referral,REC-09,Mid,2024-02-02,2024-02-06,2024-02-11,2024-02-14,2024-02-28,,Joined,4.0,5.0,3.0,14.0
+CND-0481,JOB-026,QA Automation Engineer,Naukri Portal,REC-07,Mid,2024-02-01,,,,,Applied,Dropped,,,,
+CND-0482,JOB-026,QA Automation Engineer,Naukri Portal,REC-10,Mid,2024-02-02,2024-02-03,,,,Screened,Dropped,1.0,,,
+CND-0483,JOB-026,QA Automation Engineer,Naukri Portal,REC-11,Mid,2024-01-26,2024-01-27,2024-01-30,2024-02-01,2024-04-01,,Joined,1.0,3.0,2.0,60.0
+CND-0484,JOB-026,QA Automation Engineer,Employee Referral,REC-09,Mid,2024-01-29,2024-02-02,,,,Screened,Dropped,4.0,,,
+CND-0485,JOB-027,Cloud Architect,Employee Referral,REC-06,Lead,2024-05-03,2024-05-06,2024-05-11,,,Interviewed,Dropped,3.0,5.0,,
+CND-0486,JOB-027,Cloud Architect,Naukri Portal,REC-11,Lead,2024-04-30,2024-05-05,,,,Screened,Dropped,5.0,,,
+CND-0487,JOB-027,Cloud Architect,Naukri Portal,REC-03,Lead,2024-05-02,,,,,Applied,Dropped,,,,
+CND-0488,JOB-027,Cloud Architect,Naukri Portal,REC-02,Lead,2024-05-02,2024-05-04,2024-05-18,2024-05-20,2024-05-27,,Joined,2.0,14.0,2.0,7.0
+CND-0489,JOB-027,Cloud Architect,LinkedIn,REC-02,Lead,2024-05-03,2024-05-07,,,,Screened,Dropped,4.0,,,
+CND-0490,JOB-027,Cloud Architect,Naukri Portal,REC-09,Lead,2024-04-26,2024-05-01,2024-05-15,2024-05-21,2024-07-05,,Joined,5.0,14.0,6.0,45.0
+CND-0491,JOB-027,Cloud Architect,Naukri Portal,REC-14,Lead,2024-04-28,,,,,Applied,Dropped,,,,
+CND-0492,JOB-027,Cloud Architect,LinkedIn,REC-15,Lead,2024-05-01,2024-05-06,2024-05-15,2024-05-22,2024-06-05,,Joined,5.0,9.0,7.0,14.0
+CND-0493,JOB-027,Cloud Architect,Direct Outreach,REC-08,Lead,2024-04-28,2024-04-30,2024-05-11,2024-05-15,2024-06-05,,Joined,2.0,11.0,4.0,21.0
+CND-0494,JOB-027,Cloud Architect,LinkedIn,REC-09,Lead,2024-04-29,,,,,Applied,Dropped,,,,
+CND-0495,JOB-027,Cloud Architect,LinkedIn,REC-11,Lead,2024-05-01,2024-05-03,2024-05-14,2024-05-20,2024-06-10,,Joined,2.0,11.0,6.0,21.0
+CND-0496,JOB-027,Cloud Architect,LinkedIn,REC-09,Lead,2024-05-03,2024-05-08,2024-05-19,2024-05-26,2024-06-16,,Joined,5.0,11.0,7.0,21.0
+CND-0497,JOB-027,Cloud Architect,Naukri Portal,REC-01,Lead,2024-04-27,,,,,Applied,Dropped,,,,
+CND-0498,JOB-027,Cloud Architect,Naukri Portal,REC-01,Lead,2024-04-29,2024-05-02,2024-05-09,,,Interviewed,Dropped,3.0,7.0,,
+CND-0499,JOB-027,Cloud Architect,Naukri Portal,REC-13,Lead,2024-04-30,2024-05-02,2024-05-05,2024-05-07,2024-06-06,,Joined,2.0,3.0,2.0,30.0
+CND-0500,JOB-027,Cloud Architect,Naukri Portal,REC-11,Lead,2024-05-02,2024-05-04,2024-05-18,2024-05-25,2024-07-09,,Joined,2.0,14.0,7.0,45.0
+CND-0501,JOB-027,Cloud Architect,Direct Outreach,REC-11,Lead,2024-05-01,,,,,Applied,Dropped,,,,
+CND-0502,JOB-027,Cloud Architect,LinkedIn,REC-04,Lead,2024-05-03,2024-05-05,2024-05-16,2024-05-22,2024-06-12,,Joined,2.0,11.0,6.0,21.0
+CND-0503,JOB-028,Business Analyst,Naukri Portal,REC-03,Mid,2024-04-04,2024-04-06,,,,Screened,Dropped,2.0,,,
+CND-0504,JOB-028,Business Analyst,Naukri Portal,REC-05,Mid,2024-04-07,,,,,Applied,Dropped,,,,
+CND-0505,JOB-028,Business Analyst,Employee Referral,REC-01,Mid,2024-04-08,2024-04-12,,,,Screened,Dropped,4.0,,,
+CND-0506,JOB-028,Business Analyst,Naukri Portal,REC-01,Mid,2024-04-07,2024-04-11,,,,Screened,Dropped,4.0,,,
+CND-0507,JOB-028,Business Analyst,LinkedIn,REC-09,Mid,2024-04-06,2024-04-08,,,,Screened,Dropped,2.0,,,
+CND-0508,JOB-028,Business Analyst,Naukri Portal,REC-07,Mid,2024-04-04,,,,,Applied,Dropped,,,,
+CND-0509,JOB-028,Business Analyst,Naukri Portal,REC-06,Mid,2024-04-08,,,,,Applied,Dropped,,,,
+CND-0510,JOB-028,Business Analyst,Direct Outreach,REC-10,Mid,2024-04-10,2024-04-15,,,,Screened,Dropped,5.0,,,
+CND-0511,JOB-028,Business Analyst,LinkedIn,REC-08,Mid,2024-04-06,2024-04-11,,,,Screened,Dropped,5.0,,,
+CND-0512,JOB-028,Business Analyst,Employee Referral,REC-07,Mid,2024-04-04,,,,,Applied,Dropped,,,,
+CND-0513,JOB-028,Business Analyst,LinkedIn,REC-01,Mid,2024-04-08,2024-04-13,,,,Screened,Dropped,5.0,,,
+CND-0514,JOB-028,Business Analyst,Employee Referral,REC-04,Mid,2024-04-08,,,,,Applied,Dropped,,,,
+CND-0515,JOB-028,Business Analyst,Naukri Portal,REC-13,Mid,2024-04-03,,,,,Applied,Dropped,,,,
+CND-0516,JOB-028,Business Analyst,LinkedIn,REC-04,Mid,2024-04-09,,,,,Applied,Dropped,,,,
+CND-0517,JOB-028,Business Analyst,Employee Referral,REC-15,Mid,2024-04-09,2024-04-10,2024-04-17,,,Interviewed,Dropped,1.0,7.0,,
+CND-0518,JOB-028,Business Analyst,Naukri Portal,REC-03,Mid,2024-04-07,,,,,Applied,Dropped,,,,
+CND-0519,JOB-028,Business Analyst,Employee Referral,REC-15,Mid,2024-04-07,,,,,Applied,Dropped,,,,
+CND-0520,JOB-028,Business Analyst,LinkedIn,REC-07,Mid,2024-04-08,,,,,Applied,Dropped,,,,
+CND-0521,JOB-029,Scrum Master,Naukri Portal,REC-11,Senior,2024-04-01,,,,,Applied,Dropped,,,,
+CND-0522,JOB-029,Scrum Master,Employee Referral,REC-06,Senior,2024-04-01,2024-04-04,,,,Screened,Dropped,3.0,,,
+CND-0523,JOB-029,Scrum Master,LinkedIn,REC-08,Senior,2024-04-06,2024-04-10,,,,Screened,Dropped,4.0,,,
+CND-0524,JOB-029,Scrum Master,Naukri Portal,REC-12,Senior,2024-04-06,,,,,Applied,Dropped,,,,
+CND-0525,JOB-029,Scrum Master,LinkedIn,REC-05,Senior,2024-04-05,2024-04-06,,,,Screened,Dropped,1.0,,,
+CND-0526,JOB-029,Scrum Master,Naukri Portal,REC-10,Senior,2024-04-06,2024-04-11,,,,Screened,Dropped,5.0,,,
+CND-0527,JOB-029,Scrum Master,LinkedIn,REC-12,Senior,2024-04-05,2024-04-07,2024-04-18,,,Interviewed,Dropped,2.0,11.0,,
+CND-0528,JOB-029,Scrum Master,LinkedIn,REC-05,Senior,2024-04-03,,,,,Applied,Dropped,,,,
+CND-0529,JOB-029,Scrum Master,LinkedIn,REC-14,Senior,2024-03-31,2024-04-05,2024-04-14,,,Interviewed,Dropped,5.0,9.0,,
+CND-0530,JOB-029,Scrum Master,Naukri Portal,REC-10,Senior,2024-04-07,,,,,Applied,Dropped,,,,
+CND-0531,JOB-029,Scrum Master,LinkedIn,REC-04,Senior,2024-04-01,2024-04-04,2024-04-22,2024-04-27,2024-05-27,,Joined,3.0,18.0,5.0,30.0
+CND-0532,JOB-029,Scrum Master,Naukri Portal,REC-10,Senior,2024-04-05,2024-04-08,2024-04-15,2024-04-18,2024-05-09,,Joined,3.0,7.0,3.0,21.0
+CND-0533,JOB-029,Scrum Master,Naukri Portal,REC-11,Senior,2024-04-05,2024-04-09,2024-04-18,,,Interviewed,Dropped,4.0,9.0,,
+CND-0534,JOB-029,Scrum Master,LinkedIn,REC-02,Senior,2024-04-04,2024-04-06,2024-04-13,,,Interviewed,Dropped,2.0,7.0,,
+CND-0535,JOB-029,Scrum Master,Naukri Portal,REC-01,Senior,2024-03-31,2024-04-05,,,,Screened,Dropped,5.0,,,
+CND-0536,JOB-029,Scrum Master,Naukri Portal,REC-05,Senior,2024-04-07,,,,,Applied,Dropped,,,,
+CND-0537,JOB-030,Node.js Developer,Employee Referral,REC-10,Junior,2024-03-13,2024-03-15,2024-03-24,,,Interviewed,Dropped,2.0,9.0,,
+CND-0538,JOB-030,Node.js Developer,Naukri Portal,REC-13,Junior,2024-03-11,,,,,Applied,Dropped,,,,
+CND-0539,JOB-030,Node.js Developer,Naukri Portal,REC-10,Junior,2024-03-11,2024-03-15,2024-03-18,,,Interviewed,Dropped,4.0,3.0,,
+CND-0540,JOB-030,Node.js Developer,Naukri Portal,REC-01,Junior,2024-03-12,2024-03-17,2024-03-26,2024-03-31,2024-04-07,,Joined,5.0,9.0,5.0,7.0
+CND-0541,JOB-030,Node.js Developer,Naukri Portal,REC-09,Junior,2024-03-13,2024-03-16,2024-03-25,2024-03-30,2024-04-29,,Joined,3.0,9.0,5.0,30.0
+CND-0542,JOB-030,Node.js Developer,Naukri Portal,REC-07,Junior,2024-03-12,2024-03-17,2024-03-31,2024-04-05,2024-04-12,,Joined,5.0,14.0,5.0,7.0
+CND-0543,JOB-030,Node.js Developer,Naukri Portal,REC-04,Junior,2024-03-10,2024-03-15,,,,Screened,Dropped,5.0,,,
+CND-0544,JOB-030,Node.js Developer,Naukri Portal,REC-12,Junior,2024-03-10,2024-03-12,,,,Screened,Dropped,2.0,,,
+CND-0545,JOB-030,Node.js Developer,LinkedIn,REC-08,Junior,2024-03-12,,,,,Applied,Dropped,,,,
+CND-0546,JOB-030,Node.js Developer,Employee Referral,REC-01,Junior,2024-03-12,,,,,Applied,Dropped,,,,
+CND-0547,JOB-030,Node.js Developer,LinkedIn,REC-03,Junior,2024-03-09,,,,,Applied,Dropped,,,,
+CND-0548,JOB-030,Node.js Developer,Naukri Portal,REC-15,Junior,2024-03-11,2024-03-16,2024-03-27,2024-03-29,2024-04-28,,Joined,5.0,11.0,2.0,30.0
+CND-0549,JOB-030,Node.js Developer,Direct Outreach,REC-04,Junior,2024-03-16,2024-03-21,,,,Screened,Dropped,5.0,,,
+CND-0550,JOB-030,Node.js Developer,Employee Referral,REC-10,Junior,2024-03-11,2024-03-16,2024-03-23,,,Interviewed,Dropped,5.0,7.0,,
+CND-0551,JOB-030,Node.js Developer,LinkedIn,REC-15,Junior,2024-03-16,2024-03-21,2024-03-28,,,Interviewed,Dropped,5.0,7.0,,
+CND-0552,JOB-030,Node.js Developer,Naukri Portal,REC-15,Junior,2024-03-15,2024-03-17,2024-03-24,,,Interviewed,Dropped,2.0,7.0,,
+CND-0553,JOB-030,Node.js Developer,LinkedIn,REC-09,Junior,2024-03-10,2024-03-11,2024-03-16,2024-03-18,2024-04-17,,Joined,1.0,5.0,2.0,30.0
+CND-0554,JOB-030,Node.js Developer,Naukri Portal,REC-06,Junior,2024-03-09,2024-03-14,2024-04-01,2024-04-06,2024-05-06,,Joined,5.0,18.0,5.0,30.0

@@ -1,0 +1,31 @@
+job_id,role_title,department,seniority_level,annual_ctc_inr,placement_fee_inr,date_opened,date_closed,target_ttf_days,actual_ttf_days
+JOB-001,Java Developer,Engineering,Mid,1400000,140000.0,2024-01-29,2024-02-16,25,18
+JOB-002,Python Developer,Engineering,Mid,1500000,150000.0,2024-03-11,2024-04-08,25,28
+JOB-003,DevOps Engineer,Infrastructure,Senior,1800000,180000.0,2024-02-05,2024-03-14,25,38
+JOB-004,Data Engineer,Analytics,Senior,1700000,170000.0,2024-05-19,2024-06-13,25,25
+JOB-005,React Developer,Engineering,Mid,1300000,130000.0,2024-04-18,2024-05-10,25,22
+JOB-006,QA Automation Engineer,Quality,Mid,1100000,110000.0,2024-01-24,2024-02-21,25,28
+JOB-007,Cloud Architect,Infrastructure,Lead,2500000,250000.0,2024-05-09,2024-06-13,25,35
+JOB-008,Business Analyst,Consulting,Mid,1200000,120000.0,2024-05-23,2024-06-20,25,28
+JOB-009,Scrum Master,Delivery,Senior,1600000,160000.0,2024-05-19,2024-06-23,25,35
+JOB-010,Node.js Developer,Engineering,Junior,900000,90000.0,2024-04-24,2024-05-29,25,35
+JOB-011,Java Developer,Engineering,Mid,1400000,140000.0,2024-01-02,2024-02-09,25,38
+JOB-012,Python Developer,Engineering,Mid,1500000,150000.0,2024-02-10,2024-03-19,25,38
+JOB-013,DevOps Engineer,Infrastructure,Senior,1800000,180000.0,2024-03-28,2024-04-29,25,32
+JOB-014,Data Engineer,Analytics,Senior,1700000,170000.0,2024-02-25,2024-04-20,25,55
+JOB-015,React Developer,Engineering,Mid,1300000,130000.0,2024-03-27,2024-04-21,25,25
+JOB-016,QA Automation Engineer,Quality,Mid,1100000,110000.0,2024-04-07,2024-05-02,25,25
+JOB-017,Cloud Architect,Infrastructure,Lead,2500000,250000.0,2024-03-29,2024-05-03,25,35
+JOB-018,Business Analyst,Consulting,Mid,1200000,120000.0,2024-01-12,2024-02-19,25,38
+JOB-019,Scrum Master,Delivery,Senior,1600000,160000.0,2024-05-17,2024-06-11,25,25
+JOB-020,Node.js Developer,Engineering,Junior,900000,90000.0,2024-04-06,2024-04-28,25,22
+JOB-021,Java Developer,Engineering,Mid,1400000,140000.0,2024-03-16,2024-04-27,25,42
+JOB-022,Python Developer,Engineering,Mid,1500000,150000.0,2024-04-02,2024-05-07,25,35
+JOB-023,DevOps Engineer,Infrastructure,Senior,1800000,180000.0,2024-01-18,2024-02-09,25,22
+JOB-024,Data Engineer,Analytics,Senior,1700000,170000.0,2024-02-28,2024-04-10,25,42
+JOB-025,React Developer,Engineering,Mid,1300000,130000.0,2024-01-21,2024-03-03,25,42
+JOB-026,QA Automation Engineer,Quality,Mid,1100000,110000.0,2024-01-26,2024-02-27,25,32
+JOB-027,Cloud Architect,Infrastructure,Lead,2500000,250000.0,2024-04-26,2024-06-03,25,38
+JOB-028,Business Analyst,Consulting,Mid,1200000,120000.0,2024-04-03,2024-05-01,25,28
+JOB-029,Scrum Master,Delivery,Senior,1600000,160000.0,2024-03-31,2024-04-28,25,28
+JOB-030,Node.js Developer,Engineering,Junior,900000,90000.0,2024-03-09,2024-04-16,25,38

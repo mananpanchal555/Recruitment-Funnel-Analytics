@@ -1,0 +1,16 @@
+recruiter_id,recruiter_name,roles_owned,total_placements,avg_ttf_days,preferred_source,offer_acceptance_rate_pct
+REC-01,Aryan Maharaj,1,5,38.5,Job Fair,72.0
+REC-02,Udant Dewan,2,4,31.9,Job Fair,53.1
+REC-03,Gagan Sami,3,1,28.0,Naukri Portal,74.8
+REC-04,Ayushman Chander,4,3,23.7,Job Fair,77.4
+REC-05,Viraj Tiwari,3,2,39.0,Direct Outreach,77.7
+REC-06,Rushil Saini,4,2,28.9,LinkedIn,72.6
+REC-07,Saumya Mall,3,6,37.2,Job Fair,59.8
+REC-08,Nathaniel Sami,2,2,35.2,Naukri Portal,73.0
+REC-09,Arunima Dugal,1,2,38.3,Direct Outreach,67.1
+REC-10,Gayathri Chaudry,4,4,37.5,Direct Outreach,64.6
+REC-11,Lajita Chatterjee,1,6,40.7,Job Fair,72.8
+REC-12,Hemangini Lalla,3,1,29.6,LinkedIn,61.8
+REC-13,Tripti Yadav,3,5,41.8,Job Fair,78.8
+REC-14,Kritika Brar,3,6,35.2,LinkedIn,50.7
+REC-15,Janaki Handa,2,5,46.8,Job Fair,79.0

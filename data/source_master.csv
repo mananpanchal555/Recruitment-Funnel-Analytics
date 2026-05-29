@@ -1,0 +1,6 @@
+source_id,channel,cost_per_application_inr,offer_acceptance_rate_pct,share_of_applications_pct
+SRC-01,Naukri Portal,450,52,58
+SRC-02,LinkedIn,800,61,22
+SRC-03,Employee Referral,150,79,14
+SRC-04,Direct Outreach,200,68,4
+SRC-05,Job Fair,600,44,2
